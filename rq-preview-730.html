@@ -349,7 +349,7 @@ body:has(#cutStudio:not(.hidden)) main>header,body:has(#cutStudio:not(.hidden)) 
 <script>
 'use strict';
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
-const key='lms_v02-test730', defaults=[['Filou','🦊','Orange-roter Fuchs, grüne Augen, grünes Halstuch, neugierig','hell'],['Molly','🐰','Cremeweißes Häschen, blaue Augen, rosa Ohren, hilfsbereit','sanft'],['Brumml','🐻','Gemütlicher kleiner Bär, freundlich','ruhig'],['Merle','🐤','Gelbes Entenküken, blaue Augen, lavendelfarbene Schleife, musikalisch','hell']].map((x,i)=>({id:'base'+i,name:x[0],emoji:x[1],desc:x[2],voice:x[3],image:''}));
+const key='lms_v02-test730b', defaults=[['Filou','🦊','Orange-roter Fuchs, grüne Augen, grünes Halstuch, neugierig','hell'],['Molly','🐰','Cremeweißes Häschen, blaue Augen, rosa Ohren, hilfsbereit','sanft'],['Brumml','🐻','Gemütlicher kleiner Bär, freundlich','ruhig'],['Merle','🐤','Gelbes Entenküken, blaue Augen, lavendelfarbene Schleife, musikalisch','hell']].map((x,i)=>({id:'base'+i,name:x[0],emoji:x[1],desc:x[2],voice:x[3],image:''}));
 let data;try{data=JSON.parse(localStorage.getItem(key))}catch{}if(!data||!Array.isArray(data.characters)||!Array.isArray(data.projects))data={characters:defaults,projects:[]};
 let storyboard=[],sceneIndex=0,playing=false,timer=null,activeSavedProject=null,projectSaving=false;
 if(!Array.isArray(data.backgrounds))data.backgrounds=[{id:'forest',name:'Zauberwald',desc:'Magischer Frühlingswald, warme Sonnenstrahlen, bunte Blumen, niedlicher 3D-Kinderfilmstil',image:''}];
@@ -449,7 +449,7 @@ resetProjectMedia();activeSavedProject=null;storyboard=incoming;sceneIndex=0;ren
 $('loadExample').onclick=()=>{try{importFilm(FILOU_EXAMPLE)}catch(e){alert(e.message)}};
 $('importStoryboard').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{importFilm(JSON.parse(await file.text()))}catch(err){alert('Storyboard konnte nicht importiert werden: '+err.message)}finally{e.target.value=''}};
 
-function restoreLegacySubtitles(){try{const saved=JSON.parse(localStorage.getItem('lms-subtitles-v1-test730')||'[]');if(!Array.isArray(saved)||!saved.length){alert('Keine alten Untertitel vorhanden.');return}if(!storyboard.length){alert('Bitte zuerst einen Film öffnen.');return}if(confirm('Alte, nicht einem Projekt zugeordnete Untertitel in diesen Film übernehmen?')){lmsSubtitles=structuredClone(saved);renderSubtitleItems();renderProTracks();studioPaint(studioSeek)}}catch(e){alert('Untertitel konnten nicht gelesen werden.')}}
+function restoreLegacySubtitles(){try{const saved=JSON.parse(localStorage.getItem('lms-subtitles-v1-test730b')||'[]');if(!Array.isArray(saved)||!saved.length){alert('Keine alten Untertitel vorhanden.');return}if(!storyboard.length){alert('Bitte zuerst einen Film öffnen.');return}if(confirm('Alte, nicht einem Projekt zugeordnete Untertitel in diesen Film übernehmen?')){lmsSubtitles=structuredClone(saved);renderSubtitleItems();renderProTracks();studioPaint(studioSeek)}}catch(e){alert('Untertitel konnten nicht gelesen werden.')}}
 function actualDuration(scenes=storyboard){return Math.round(scenes.reduce((sum,sc)=>sum+Math.max(0,Number(sc.end)-Number(sc.start)||0),0)*100)/100}
 function syncDurationField(value){const select=$('duration');select.querySelectorAll('option[data-custom-duration]').forEach(o=>o.remove());if(!Array.from(select.options).some(o=>o.value===String(value))){const option=new Option(value+' Sekunden (aktuell)',String(value));option.dataset.customDuration='1';select.appendChild(option)}select.value=String(value)}
 function snapshot(){return {title:$('title').value.trim(),story:$('story').value,duration:actualDuration(),background:$('filmBg').value,people:selected(),scenes:structuredClone(storyboard),subtitles:structuredClone(lmsSubtitles),date:new Date().toLocaleDateString('de-DE')}}
@@ -531,7 +531,7 @@ $('restore').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const
 let musicURL=null,rendering=false;const sceneAudioFiles={};const characterAudioFiles={};
 $('musicFile').onchange=e=>{if(musicURL)URL.revokeObjectURL(musicURL);const f=e.target.files[0];musicURL=f?URL.createObjectURL(f):null;$('musicPlayer').src=musicURL||'';$('renderStatus').textContent=f?'Musik geladen: '+f.name:'Keine Musik ausgewählt'};
 $('musicVol').oninput=e=>$('musicPlayer').volume=Number(e.target.value)/100;
-const AUDIO_SETTINGS_KEY='lmsAudioSettings37-test730';
+const AUDIO_SETTINGS_KEY='lmsAudioSettings37-test730b';
 function readAudioSettings(){try{return JSON.parse(localStorage.getItem(AUDIO_SETTINGS_KEY)||'{}')}catch{return {}}}
 function saveAudioSettings(){try{localStorage.setItem(AUDIO_SETTINGS_KEY,JSON.stringify({fadeIn:Number($('musicFadeIn').value)||0,fadeOut:Number($('musicFadeOut').value)||0,duck:$('duckMusic').checked,duckLevel:Number($('duckLevel').value),volume:Number($('musicVol').value)}))}catch{}}
 {const settings=readAudioSettings();if(settings.fadeIn!=null)$('musicFadeIn').value=settings.fadeIn;if(settings.fadeOut!=null)$('musicFadeOut').value=settings.fadeOut;if(settings.duck!=null)$('duckMusic').checked=settings.duck;if(settings.duckLevel!=null)$('duckLevel').value=settings.duckLevel;if(settings.volume!=null)$('musicVol').value=settings.volume;['musicFadeIn','musicFadeOut','duckMusic','duckLevel','musicVol'].forEach(id=>$(id).addEventListener('change',saveAudioSettings))}
@@ -789,7 +789,7 @@ function renderProTracks(){
 function renderTimeline(){const el=$('timelinePanel');if(!el)return;const total=storyboard.reduce((a,x)=>a+Math.max(1,x.end-x.start),0);el.innerHTML=`<div class="scene"><h3>🎚️ Film-Zeitleiste</h3><p class="muted">Szenenlänge ändern, Sprechertext und Bewegung pro Szene planen. Gesamt: <strong>${total} Sekunden</strong>. Tippe auf eine Szene, um sie in der Vorschau anzusehen.</p><div style="display:flex;overflow-x:auto;gap:5px;padding:10px 0">${storyboard.map((x,i)=>`<button type="button" data-time-open="${i}" style="flex:0 0 ${Math.max(88,Math.min(240,(x.end-x.start)*13))}px;min-height:66px;background:${i%2?'#e5d8fa':'#d9f1ec'};color:#35294b;border:1px solid #bca7da;border-radius:9px;padding:7px"><b>${i+1}. ${esc(x.title)}</b><br><small>${x.end-x.start} s · ${esc(x.motion||'idle')}</small></button>`).join('')}</div><p class="muted">Die Zeitblöcke zeigen die Reihenfolge und ungefähr die relative Szenenlänge.</p>${storyboard.map((x,i)=>`<div style="display:flex;align-items:center;gap:10px;margin:8px 0;flex-wrap:wrap"><label style="flex:1;min-width:110px">Szene ${i+1}: ${esc(x.title)}</label><input type="number" data-time-length="${i}" min="1" max="300" step="1" value="${Math.max(1,x.end-x.start)}" style="width:80px;flex:none"><span>Sek.</span></div>`).join('')}<button type="button" class="alt" id="timelineApply">⏱️ Szenenlängen übernehmen</button><h3>🎭 Bewegungs-Zeitleiste</h3><p class="muted">Lege pro Figur Bewegungswechsel innerhalb einer Szene fest. Die Zeiten zählen ab Szenenbeginn. Die Bewegungen erscheinen im Videoexport; die Szenenvorschau zeigt zunächst den Anfangszustand.</p>${storyboard.map((sc,i)=>`<div style="background:#eef8f6;border-radius:12px;padding:12px;margin:10px 0"><strong>Szene ${i+1}: ${esc(sc.title)}</strong><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:end;margin-top:8px"><label style="flex:1;min-width:105px">Figur<select data-cue-person="${i}">${chosenPeople().map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select></label><label style="width:90px">Sekunde<input type="number" data-cue-at="${i}" min="0" max="${sc.end-sc.start}" step="0.5" value="0"></label><label style="flex:1;min-width:110px">Bewegung<select data-cue-motion="${i}"><option value="idle">Stehen</option><option value="walk">Laufen</option><option value="hop">Hüpfen</option><option value="wave">Winken</option><option value="zoom">Heranzoomen</option><option value="closeup">Nahaufnahme</option></select></label></div><button type="button" class="alt" data-cue-add="${i}">＋ Bewegung hinzufügen</button><div style="margin-top:8px">${(sc.motionCues||[]).map((c,j)=>`<div style="display:flex;gap:8px;align-items:center;justify-content:space-between;padding:5px 0;border-top:1px solid #d5e6e0"><span>${Number(c.at)} s · ${esc(chosenPeople().find(x=>x.id===c.character)?.name||c.character)} · ${esc({idle:'Stehen',walk:'Laufen',hop:'Hüpfen',wave:'Winken',zoom:'Heranzoomen',closeup:'Nahaufnahme'}[c.motion]||c.motion)}</span><button type="button" class="danger" data-cue-del="${i}:${j}" style="width:auto">✕</button></div>`).join('')||'<small>Noch keine Bewegungswechsel.</small>'}</div></div>`).join('')}<h3>🗣️ Stimmen direkt ausprobieren</h3><p class="muted">Nutze die auf deinem iPhone verfügbaren deutschen Systemstimmen. Speichere pro Figur eine eigene Systemstimme, Stimmhöhe und Tempo auf diesem Gerät. Das ist eine Hörprobe, keine KI-Stimme und keine exportierbare Audiodatei. Für den Filmexport weiterhin eigene Audiodateien hochladen.</p><label>Figur</label><select id="ttsCharacter">${chosenPeople().map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select><label>Systemstimme</label><select id="ttsVoice"><option value="">Automatische deutsche Stimme</option></select><label>Stimmhöhe</label><input id="ttsPitch" type="range" min="0.7" max="1.6" step="0.05" value="1.1"><label>Tempo</label><input id="ttsRate" type="range" min="0.7" max="1.3" step="0.05" value="0.9"><button type="button" class="alt" id="ttsSavePreset">💾 Stimme für diese Figur merken</button><small id="ttsPresetStatus" class="muted"></small><label>Text zum Vorlesen</label><textarea id="ttsText" placeholder="Hallo! Ich bin Filou!"></textarea><button type="button" id="ttsPlay">🔊 Stimme anhören</button><button type="button" class="alt" id="ttsStop">⏹ Stimme stoppen</button><small id="ttsStatus" class="muted"></small><h3>✨ KI-Stimmen vorbereiten</h3><p class="muted">Erstelle einen Dialogtext für einen externen KI-Sprachdienst. Die App benötigt dafür keinen API-Schlüssel. Die dort erzeugte Audiodatei kannst du unten bei „Stimmen pro Figur und Szene“ importieren. Eine automatische KI-Erzeugung innerhalb dieser App ist noch nicht eingerichtet.</p><label>Szene</label><select id="aiScene">${storyboard.map((sc,i)=>`<option value="${i}">${i+1}. ${esc(sc.title)}</option>`).join('')}</select><label>Figur</label><select id="aiCharacter">${chosenPeople().map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select><label>Dialogtext für diese Stimme</label><textarea id="aiDialogue" placeholder="Hallo Molly! Komm, wir spielen!"></textarea><label>Stimmcharakter / Anweisung für die KI</label><textarea id="aiStyle" placeholder="Fröhliche, kindgerechte deutsche Stimme; natürlich und klar gesprochen."></textarea><button type="button" class="alt" id="aiFromScene">📄 Text aus Szene übernehmen</button><button type="button" id="aiCopy">📋 Sprecheranweisung kopieren</button><button type="button" class="alt" id="aiDownload">⬇️ Sprecheranweisung speichern</button><small class="muted" id="aiStatus" aria-live="polite"></small><h3>🎙️ Stimme direkt aufnehmen</h3><p class="muted">Wähle Szene und Figur. Tippe auf Aufnahme starten und erlaube den Mikrofonzugriff. Nach dem Stoppen wird die Aufnahme direkt der gewählten Figur in der gewählten Szene zugeordnet. Sie lässt sich anhören und wird bei unterstütztem Videoexport verwendet.</p><label>Szene</label><select id="recScene">${storyboard.map((sc,i)=>`<option value="${i}">${i+1}. ${esc(sc.title)}</option>`).join('')}</select><label>Figur</label><select id="recCharacter">${chosenPeople().map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="recStart">🔴 Aufnahme starten</button><button type="button" id="recStop" class="alt" disabled>⏹ Aufnahme beenden</button><button type="button" id="recListen" class="alt">▶ Aufnahme anhören</button></div><small id="recStatus" class="muted" aria-live="polite">Noch keine Aufnahme gestartet.</small><p class="muted">Mikrofonzugriff funktioniert nur auf einer sicheren Seite (HTTPS), etwa deiner GitHub-Pages-App. Audio wird nicht auf einen Server hochgeladen. Die Aufnahmen bleiben zunächst nur während der aktuellen Sitzung verfügbar; lade sie über „Aufnahme speichern“ auf dein iPhone, um sie dauerhaft zu sichern.</p><button type="button" class="alt" id="recDownload" disabled>⬇️ Aufnahme speichern</button><h3>🎚️ Dialoge mit dem Finger verschieben</h3><p class="muted">Schiebe den Regler einer Figur nach links oder rechts. Er bestimmt den Start ihrer hochgeladenen Sprachaufnahme in dieser Szene.</p><h3>🎤 Stimmen pro Figur und Szene</h3><p class="muted">Lade für jede Figur eine eigene Sprachaufnahme hoch. Lege fest, wie viele Sekunden nach Szenenbeginn die Stimme startet. Die Tonspuren werden in der Vorschau und beim unterstützten Videoexport berücksichtigt.</p>${storyboard.map((sc,i)=>`<div style="background:#f8f5fd;border-radius:12px;padding:10px;margin:10px 0"><strong>Szene ${i+1}: ${esc(sc.title)}</strong>${chosenPeople().map(c=>{const key=i+':'+c.id;const offset=Math.max(0,Number(sc.voiceOffsets?.[c.id]||0));return `<div style="border-top:1px solid #e4d9ee;margin-top:9px;padding-top:9px"><label>🎙️ ${esc(c.name)} · Audiodatei</label><input type="file" accept="audio/*" data-char-audio="${esc(key)}"><small data-char-status="${esc(key)}">${characterAudioFiles[key]?esc(characterAudioFiles[key].name):'Keine Datei ausgewählt'}</small><label>Start nach Szenenbeginn (Sekunden)</label><input type="number" min="0" max="${Math.max(0,sc.end-sc.start)}" step="0.1" value="${offset}" data-voice-offset="${i}" data-voice-character="${esc(c.id)}"><input type="range" min="0" max="${Math.max(0,sc.end-sc.start)}" step="0.1" value="${offset}" data-voice-slider="${i}" data-voice-character="${esc(c.id)}"></div>`}).join('')}</div>`).join('')}<p class="muted">Hinweis: Audiodateien bleiben nur während der aktuellen Sitzung ausgewählt. Nach erneutem Öffnen der App musst du sie wieder hochladen. Sprechertexte und Startzeiten werden mit dem Projekt gespeichert.</p><p class="muted">Sprachdateien kannst du weiterhin unter der jeweiligen Szene hochladen. Eine automatische Spracherzeugung oder Lippensynchronisation ist noch nicht enthalten.</p></div>`;const ttsChar=el.querySelector('#ttsCharacter'),ttsText=el.querySelector('#ttsText'),ttsVoice=el.querySelector('#ttsVoice');
 const fillVoices=()=>{if(!ttsVoice)return;const old=ttsVoice.value;const voices=('speechSynthesis' in window)?speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('de')):[];ttsVoice.innerHTML='<option value="">Automatische deutsche Stimme</option>'+voices.map((v,i)=>`<option value="${i}">${esc(v.name)} (${esc(v.lang)})</option>`).join('');ttsVoice.value=old};
 fillVoices();if('speechSynthesis' in window)speechSynthesis.onvoiceschanged=fillVoices;
-const presetKey='littleMagicVoicePresetsV1-test730';
+const presetKey='littleMagicVoicePresetsV1-test730b';
 const readPresets=()=>{try{return JSON.parse(localStorage.getItem(presetKey)||'{}')}catch{return {}}};
 const presetStatus=el.querySelector('#ttsPresetStatus');
 ttsChar.onchange=()=>{const c=data.characters.find(c=>c.id===ttsChar.value);ttsText.value='Hallo, ich bin '+(c?.name||'')+'! Schön, dass du da bist!';const preset=readPresets()[ttsChar.value];if(preset){el.querySelector('#ttsPitch').value=preset.pitch;el.querySelector('#ttsRate').value=preset.rate;const voices=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('de'));const i=voices.findIndex(v=>v.name===preset.name&&v.lang===preset.lang);ttsVoice.value=i>=0?String(i):'';presetStatus.textContent='✓ Gespeicherte Stimme geladen.'}else{ttsVoice.value='';el.querySelector('#ttsPitch').value=1.1;el.querySelector('#ttsRate').value=.9;presetStatus.textContent='Noch keine Stimme für diese Figur gespeichert.'}};ttsChar.onchange();
@@ -896,7 +896,7 @@ ctx.fillStyle='#ffffffb8';ctx.fillRect(24,20,912,64);ctx.fillStyle='#3d2e61';ctx
 const sceneNumber=storyboard.indexOf(scene),frames=sceneFrames[sceneNumber],hasFrames=frames&&(frames.start||frames.end);if(hasFrames){const progress=Math.max(0,Math.min(1,(t-scene.start)/Math.max(0.01,scene.end-scene.start)));if(frames.start&&frames.end){paintFrame(ctx,frames.start,1,scene,t-scene.start);paintFrame(ctx,frames.end,progress,scene,t-scene.start)}else paintFrame(ctx,frames.start||frames.end,1,scene,t-scene.start)}
 if(!hasFrames)actors.forEach((a,i)=>{const lay=sceneLayout(scene,a.c,i);if(!lay.visible)return;const cx=960*lay.x/100,cy=540*lay.y/100;const m=activeMotion(scene,a.c.id,t-scene.start),phase=t*3+i;let dx=0,dy=Math.sin(phase)*7,rot=0,scale=(scene.actorScale||100)/100*lay.size/100;if(m==='hop')dy=-Math.abs(Math.sin(t*5+i))*45;if(m==='walk'){dx=Math.sin(t*1.7+i)*45;rot=Math.sin(t*3+i)*.04}if(m==='wave')rot=Math.sin(t*5+i)*.11;if(m==='zoom')scale*=1+.13*(t-scene.start)/Math.max(1,scene.end-scene.start);if(m==='closeup')scale*=1.55;ctx.save();ctx.translate(cx+dx,cy+dy-150*scale);ctx.rotate(rot);ctx.scale(scale,scale);if(a.img){drawCover(ctx,a.img,-100,0,200,200)}else{ctx.font='150px serif';ctx.fillText(a.c.emoji||'⭐',0,145)}ctx.font='bold 24px system-ui';ctx.fillStyle='#38294d';ctx.fillText(a.c.name,0,228);ctx.restore()});
 ctx.fillStyle='#241936d9';ctx.fillRect(25,448,910,75);ctx.fillStyle='white';ctx.font='24px system-ui';const lines=wrapLines(ctx,scene.voice,860);lines.slice(0,2).forEach((line,j)=>ctx.fillText(line,480,478+j*29));}
-const subtitle=subtitleAt(t);if(subtitle?.text){let options={};try{options=JSON.parse(localStorage.getItem('lms-sub-style-v1-test730')||'{}')}catch{};ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';const size=Math.max(16,Math.min(64,(Number(options.size)||23)*1.3));ctx.font='bold '+size+'px system-ui';ctx.lineWidth=4;ctx.strokeStyle='#000';const text=wrapLines(ctx,subtitle.text,880).slice(0,3);if(options.bg){ctx.fillStyle='#000b';ctx.fillRect(30,475-(text.length-1)*(size+4)-size,900,text.length*(size+4)+size)}ctx.fillStyle=/^#[0-9a-f]{6}$/i.test(options.color||'')?options.color:'#ffffff';text.forEach((line,j)=>{const y=475-(text.length-1)*(size+4)+j*(size+4);ctx.strokeText(line,480,y);ctx.fillText(line,480,y)});ctx.restore()}
+const subtitle=subtitleAt(t);if(subtitle?.text){let options={};try{options=JSON.parse(localStorage.getItem('lms-sub-style-v1-test730b')||'{}')}catch{};ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';const size=Math.max(16,Math.min(64,(Number(options.size)||23)*1.3));ctx.font='bold '+size+'px system-ui';ctx.lineWidth=4;ctx.strokeStyle='#000';const text=wrapLines(ctx,subtitle.text,880).slice(0,3);if(options.bg){ctx.fillStyle='#000b';ctx.fillRect(30,475-(text.length-1)*(size+4)-size,900,text.length*(size+4)+size)}ctx.fillStyle=/^#[0-9a-f]{6}$/i.test(options.color||'')?options.color:'#ffffff';text.forEach((line,j)=>{const y=475-(text.length-1)*(size+4)+j*(size+4);ctx.strokeText(line,480,y);ctx.fillText(line,480,y)});ctx.restore()}
 const local=Math.max(0,t-scene.start),len=scene.end-scene.start,fi=Math.max(0,Number(scene.visualFadeIn)||0),fo=Math.max(0,Number(scene.visualFadeOut)||0);const visibility=Math.max(0,Math.min(1,fi?local/fi:1,fo?(len-local)/fo:1));if(visibility<1){ctx.save();ctx.globalAlpha=1-visibility;ctx.fillStyle='#000';ctx.fillRect(0,0,960,540);ctx.restore()}
 $('renderStatus').textContent='Video wird erstellt: '+Math.min(100,Math.round(t/duration*100))+' %';
 if(t<duration){requestAnimationFrame(loop)}else resolve()}catch(err){reject(err)}};loop()});
@@ -1080,7 +1080,7 @@ fx?.addEventListener('change',()=>{
 </script><script>
 (function(){
 const $q=id=>document.getElementById(id);
-const storage='lms-sub-style-v1-test730';
+const storage='lms-sub-style-v1-test730b';
 let style={size:23,color:'#ffffff',bg:false};
 try{style={...style,...JSON.parse(localStorage.getItem(storage)||'{}')}}catch{}
 function stylePreview(){
@@ -1445,7 +1445,7 @@ function boot(){
    say('Zum Film hinzugefügt: '+song.name);
   }catch(e){say('Aktion fehlgeschlagen: '+e.message)}
  });
- const linksRoot=by('rqSunoLinks'),linkInput=by('rqSunoLink'),linkButton=by('rqSunoSaveLink'),key='rq-crafted-suno-links-v1-test730';
+ const linksRoot=by('rqSunoLinks'),linkInput=by('rqSunoLink'),linkButton=by('rqSunoSaveLink'),key='rq-crafted-suno-links-v1-test730b';
  function getLinks(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}}
  function showLinks(){if(!linksRoot)return;linksRoot.innerHTML=getLinks().map((u,i)=>'<div class="rq-persist-item"><strong>🔗 '+esc(u)+'</strong><button type="button" data-link="'+i+'">Öffnen</button><button type="button" data-unlink="'+i+'">🗑️</button></div>').join('')}
  linkButton?.addEventListener('click',()=>{
@@ -1469,7 +1469,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script>
 // One additive migration for every library, backup and project operation.
 function rqAudioOpen(){return new Promise((resolve,reject)=>{
- let req,blocked=false;try{req=indexedDB.open('rq-crafted-local-audio-v1-test730',3)}catch(e){reject(e);return}
+ let req,blocked=false;try{req=indexedDB.open('rq-crafted-local-audio-v1-test730b',3)}catch(e){reject(e);return}
  req.onupgradeneeded=()=>{for(const name of ['songs','effects'])if(!req.result.objectStoreNames.contains(name))req.result.createObjectStore(name,{keyPath:'id'})};
  req.onerror=()=>reject(req.error||Error('Audiodatenbank nicht verfügbar'));
  req.onblocked=()=>{blocked=true;reject(Error('Bitte andere geöffnete RQ-crafted-Tabs schließen und neu laden.'))};
@@ -1540,7 +1540,7 @@ function initArchive(){
  if(!status)return;
  const say=t=>status.textContent=t;
  const clean=t=>String(t||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const dbName='rq-crafted-local-audio-v1-test730';
+ const dbName='rq-crafted-local-audio-v1-test730b';
  function connect(){return rqAudioOpen()}
  async function transact(store,mode,operation){
   const db=await connect();
@@ -1623,7 +1623,7 @@ function initArchive(){
  el('rqWaveSeek').addEventListener('input',e=>{if(player&&waveDuration){player.currentTime=waveDuration*Number(e.target.value)/1000;waveTick()}});
  canvas.addEventListener('click',e=>{if(player&&waveDuration){const box=canvas.getBoundingClientRect();player.currentTime=waveDuration*Math.max(0,Math.min(1,(e.clientX-box.left)/box.width));waveTick()}});
  
- const foldersKey='rq-crafted-folders-v1-test730';
+ const foldersKey='rq-crafted-folders-v1-test730b';
  const defaults=[{id:'music-ideas',name:'💡 Filmideen',parent:'songs'},{id:'music-spring',name:'🌷 Frühlingslieder',parent:'songs'},{id:'fx-nature',name:'🌿 Naturgeräusche',parent:'effects'}];
  function folders(){try{const saved=JSON.parse(localStorage.getItem(foldersKey)||'null');return Array.isArray(saved)?saved:defaults.slice()}catch(e){return defaults.slice()}}
  function saveFolders(items){localStorage.setItem(foldersKey,JSON.stringify(items))}
@@ -1808,7 +1808,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
  }
  function readMain(){
-  const raw=localStorage.getItem('lms_v02-test730');if(!raw)throw Error('Keine gespeicherten Projekte gefunden.');
+  const raw=localStorage.getItem('lms_v02-test730b');if(!raw)throw Error('Keine gespeicherten Projekte gefunden.');
   const parsed=JSON.parse(raw);
   if(!Array.isArray(parsed.projects)||!Array.isArray(parsed.characters))throw Error('Projektdaten ungültig.');
   return parsed;
@@ -1831,7 +1831,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
    if(!Array.isArray(merged.backgrounds)||!merged.backgrounds.length)merged.backgrounds=incoming.backgrounds||[];
    // Do not modify storage until a complete merged payload has been validated.
    const serialized=JSON.stringify(merged);
-   localStorage.setItem('lms_v02-test730',serialized);
+   localStorage.setItem('lms_v02-test730b',serialized);
    // The app keeps its own in-memory data object. Reload to synchronize it safely.
    say('✓ '+fresh.length+' Projekte importiert. Die Seite wird jetzt neu geladen.');
    setTimeout(()=>location.reload(),900);
@@ -1850,7 +1850,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     if(!(row.blob instanceof Blob))continue;
     files[name].push({...row,blob:undefined,base64:await encodeBlob(row.blob),blobType:row.blob.type});count++;
    }
-   download('RQ-crafted-Musik-'+stamp()+'.json',{format:'rq-crafted-audio-backup',version:1,createdAt:new Date().toISOString(),files,folders:localStorage.getItem('rq-crafted-folders-v1-test730'),sunoLinks:localStorage.getItem('rq-crafted-suno-links-v1-test730')});
+   download('RQ-crafted-Musik-'+stamp()+'.json',{format:'rq-crafted-audio-backup',version:1,createdAt:new Date().toISOString(),files,folders:localStorage.getItem('rq-crafted-folders-v1-test730b'),sunoLinks:localStorage.getItem('rq-crafted-suno-links-v1-test730b')});
    say('✓ '+count+' Audiodateien gesichert. Bitte heruntergeladene Datei prüfen.');
   }catch(e){say('Musik-Backup fehlgeschlagen: '+e.message)}finally{db?.close()}
  });
@@ -1866,8 +1866,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     const rows=(payload.files[name]||[]).filter(x=>!existing.has(x.id)&&typeof x.base64==='string').map(x=>{const {base64,blobType,...meta}=x;return {...meta,blob:decodeBlob(base64,blobType)}});
     await putAll(db,name,rows);restored+=rows.length;
    }
-   if(payload.folders){const old=JSON.parse(localStorage.getItem('rq-crafted-folders-v1-test730')||'[]'),incoming=JSON.parse(payload.folders),ids=new Set(old.map(x=>x.id));if(Array.isArray(incoming))localStorage.setItem('rq-crafted-folders-v1-test730',JSON.stringify([...old,...incoming.filter(x=>!ids.has(x.id))]))}
-   if(payload.sunoLinks&&!localStorage.getItem('rq-crafted-suno-links-v1-test730'))localStorage.setItem('rq-crafted-suno-links-v1-test730',payload.sunoLinks);
+   if(payload.folders){const old=JSON.parse(localStorage.getItem('rq-crafted-folders-v1-test730b')||'[]'),incoming=JSON.parse(payload.folders),ids=new Set(old.map(x=>x.id));if(Array.isArray(incoming))localStorage.setItem('rq-crafted-folders-v1-test730b',JSON.stringify([...old,...incoming.filter(x=>!ids.has(x.id))]))}
+   if(payload.sunoLinks&&!localStorage.getItem('rq-crafted-suno-links-v1-test730b'))localStorage.setItem('rq-crafted-suno-links-v1-test730b',payload.sunoLinks);
    say('✓ '+restored+' Audiodateien importiert. Bitte Seite neu laden.');
   }catch(err){say('Musikimport fehlgeschlagen: '+err.message)}finally{db?.close()}
  });
@@ -1890,7 +1890,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
- const add=$('subtitleAdd');if(add){const b=document.createElement('button');b.type='button';b.className='alt';b.textContent='Alte Untertitel übernehmen';b.onclick=restoreLegacySubtitles;try{if(JSON.parse(localStorage.getItem('lms-subtitles-v1-test730')||'[]').length)add.after(b)}catch{}}
+ const add=$('subtitleAdd');if(add){const b=document.createElement('button');b.type='button';b.className='alt';b.textContent='Alte Untertitel übernehmen';b.onclick=restoreLegacySubtitles;try{if(JSON.parse(localStorage.getItem('lms-subtitles-v1-test730b')||'[]').length)add.after(b)}catch{}}
 });
 </script><style id="rq660-cut-layout">
 /* Isolated cutting workspace. The rest of the studio keeps its current design. */
@@ -2296,7 +2296,7 @@ function rqPaintClipWaveforms(root){
 </style><script id="rq680-media">/* RQ-crafted 7.3.0. Visual media is stored on the device, not uploaded to Pages. */
 const rqVisualFiles=new Map(),rqVisualURLs=new Map();
 let rqVisualBusy=false,rqVisualImportMode='append';
-function rqVisualDB(){return new Promise((ok,bad)=>{const req=indexedDB.open('rq-crafted-visual-media-v1-test730',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('media'))req.result.createObjectStore('media',{keyPath:'id'})};req.onerror=()=>bad(req.error||Error('Medienspeicher nicht verfügbar'));req.onblocked=()=>bad(Error('Andere RQ-crafted-Tabs bitte schließen'));req.onsuccess=()=>{const db=req.result;db.onversionchange=()=>db.close();ok(db)}})}
+function rqVisualDB(){return new Promise((ok,bad)=>{const req=indexedDB.open('rq-crafted-visual-media-v1-test730b',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('media'))req.result.createObjectStore('media',{keyPath:'id'})};req.onerror=()=>bad(req.error||Error('Medienspeicher nicht verfügbar'));req.onblocked=()=>bad(Error('Andere RQ-crafted-Tabs bitte schließen'));req.onsuccess=()=>{const db=req.result;db.onversionchange=()=>db.close();ok(db)}})}
 async function rqVisualTx(mode,operation){const db=await rqVisualDB();return new Promise((ok,bad)=>{let tx,req;try{tx=db.transaction('media',mode);req=operation(tx.objectStore('media'))}catch(e){db.close();bad(e);return}tx.oncomplete=()=>{db.close();ok(req?.result)};tx.onabort=tx.onerror=()=>{db.close();bad(tx.error||Error('Mediendatei konnte nicht gespeichert werden'))}})}
 function rqVisualURL(id){const file=rqVisualFiles.get(id);if(!file)return '';if(!rqVisualURLs.has(id))rqVisualURLs.set(id,URL.createObjectURL(file));return rqVisualURLs.get(id)}
 function rqPauseMedia(){document.querySelectorAll('video.rq-scene-media').forEach(v=>v.pause())}
@@ -2475,7 +2475,7 @@ function rqBindSceneActions(sc,index){
 </script><style>.rq-full-backup{padding:10px 12px;border:1px solid #aa91d9;border-radius:12px;background:rgba(160,134,215,.12);margin:10px 0}.rq-full-backup h3{margin:0 0 6px}.rq-full-backup p{font-size:13px;margin:6px 0}.rq-full-backup label{display:block;font-size:13px;margin-top:8px}.rq-full-backup #rqFullStatus{overflow-wrap:anywhere;font-weight:600}.rq-safety-backup details{margin:12px 0}.rq-safety-backup summary{cursor:pointer;font-size:13px}</style><script>/* Portable local backup, v1. Header + UTF-8 manifest + original binary assets.
    Never overwrite an existing project or asset. No network calls. */
 const rqFullMagic='RQBACK01',rqFullMaxManifest=32*1024*1024,rqFullStores=['media','songs','effects'];
-const rqFullKeys=['lms_v02-test730','rq-crafted-folders-v1-test730','rq-crafted-suno-links-v1-test730'];
+const rqFullKeys=['lms_v02-test730b','rq-crafted-folders-v1-test730b','rq-crafted-suno-links-v1-test730b'];
 const rqFullDefaultFolders=[{id:'music-ideas',name:'💡 Filmideen',parent:'songs'},{id:'music-spring',name:'🌷 Frühlingslieder',parent:'songs'},{id:'fx-nature',name:'🌿 Naturgeräusche',parent:'effects'}];
 const rqFullObject=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 const rqFullId=x=>typeof x==='string'&&/^[\p{L}\p{N}_. -]{1,180}$/u.test(x)&&!['__proto__','constructor','prototype'].includes(x);
@@ -3052,7 +3052,7 @@ function rqCameraFollow(sc){
  const pixel=(x,y)=>Array.from(ctx.getImageData(x,y,1,1).data);await seek(1);const l=pixel(140,180),r=pixel(800,180);check(l[2]>l[0]+60&&r[0]>r[2]+60,'Fotoexport gespiegelt');
  const marker=()=>{const p=ctx.getImageData(0,245,960,50).data;let total=0,n=0;for(let i=0;i<p.length;i+=4)if(p[i]>215&&p[i+1]>215&&p[i+2]>215){total+=i/4%960;n++}return n?total/n:NaN};
  const a=marker();await seek(3);const z=marker();check(z>a+35,'Fotoexport animiert');
- await seek(5);const edge=pixel(20,270),mid=ctx.getImageData(450,200,60,120).data;let light=0,delta=0;for(let i=0;i<mid.length;i+=4){light+=mid[i];delta+=Math.max(mid[i],mid[i+1],mid[i+2])-Math.min(mid[i],mid[i+1],mid[i+2])}check(Math.max(...edge.slice(0,3))<12&&light/(mid.length/4)>5&&delta/(mid.length/4)<6,'Videoexport gedreht und monochrom');
+ await seek(5);const edge=pixel(20,270),mid=ctx.getImageData(450,200,60,120).data;let light=0,delta=0;for(let i=0;i<mid.length;i+=4){light+=mid[i];delta+=Math.max(mid[i],mid[i+1],mid[i+2])-Math.min(mid[i],mid[i+1],mid[i+2])}check(Math.max(...edge.slice(0,3))<12,'Videoexport Rand '+edge.join(','));check(light/(mid.length/4)>5,'Videoexport Helligkeit '+light/(mid.length/4));check(delta/(mid.length/4)<6,'Videoexport Farbe '+delta/(mid.length/4));
  studioPaint(1);rqOpenCutTool('motion');status.textContent='PASS: '+checks.join(' · ');status.style.background='#164b34';
  }catch(e){status.textContent='FAIL: '+e.message+' · '+checks.join(' · ');status.style.background='#831c24';console.error(e)}finally{b.disabled=false;}
  };
