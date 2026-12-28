@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7254b8"><title>RQ-crafted Studio – 6.9.0</title>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7254b8"><title>RQ-crafted Studio – 7.0.0</title>
 <style>
 :root{font-family:system-ui,-apple-system,sans-serif;color:#32254a;background:#f7f2ff}*{box-sizing:border-box}body{margin:0}main{max-width:750px;margin:auto;padding:16px 16px 60px}header{background:linear-gradient(125deg,#6f53b7,#bf86cb);color:white;border-radius:22px;padding:25px}h1{font-size:29px;margin:5px 0}h2{font-size:20px;margin:0 0 12px}p{line-height:1.5}nav{display:flex;gap:6px;overflow:auto;margin:14px 0}nav button{margin:0;white-space:nowrap;flex:1}section{background:white;border-radius:18px;padding:19px;margin:14px 0;box-shadow:0 4px 18px #33215b12}label{display:block;font-weight:650;margin:12px 0 5px}input,textarea,select{width:100%;font:inherit;border:1px solid #d5c8e7;border-radius:11px;padding:11px;background:white;color:#32254a}textarea{min-height:85px}button{font:inherit;font-weight:650;background:#7154b7;border:0;color:white;border-radius:11px;padding:11px 14px;margin:7px 4px 3px 0;cursor:pointer}button.alt{background:#eee7fa;color:#533e82}button.danger{background:#fbe8ee;color:#9a2e56}button:disabled{opacity:.45}.muted{color:#786d89;font-size:13px}.hidden{display:none!important}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:#f2ebfa;padding:8px 11px;border-radius:20px;font-weight:500;margin:0}.chip input{width:auto}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{border:1px solid #e6dcef;border-radius:14px;padding:10px;min-width:0}.avatar{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#f1eafa;display:grid;place-items:center;font-size:50px}.scene{border-left:4px solid #ac88d6;background:#faf7ff;border-radius:10px;padding:12px;margin:9px 0}.stage{position:relative;aspect-ratio:16/9;background:linear-gradient(#cce9ff 0 60%,#9cce99 60%);overflow:hidden;border-radius:15px;display:flex;align-items:flex-end;justify-content:center;gap:15px;padding:0 15px 20px}.actor{width:30%;max-width:170px;animation:bob 2.4s ease-in-out infinite;text-align:center}.actor:nth-child(2){animation-delay:.6s}.actor img{width:100%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 5px 5px #5554)}.actor .emoji{font-size:clamp(45px,12vw,110px)}.actor span{display:block;font-size:12px;background:#ffffffbd;border-radius:9px;padding:3px}.stage-caption{position:absolute;top:8px;left:8px;right:8px;text-align:center;background:#fff9;padding:5px;border-radius:8px;font-weight:700;font-size:13px}@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.row button{flex:initial}.pill{display:inline-block;background:#f2eafa;border-radius:20px;padding:5px 10px;margin:3px;font-size:13px}small{font-size:12px}#status{min-height:20px;color:#664c91}
 @keyframes lmsIdle{50%{transform:translateY(-8px)}}@keyframes lmsHop{50%{transform:translateY(-42px)}}@keyframes lmsWalk{25%{transform:translateX(-35px) rotate(-3deg)}75%{transform:translateX(35px) rotate(3deg)}}@keyframes lmsWave{50%{transform:rotate(9deg)}}
@@ -327,8 +327,8 @@ body:has(#cutStudio:not(.hidden)) main>header,body:has(#cutStudio:not(.hidden)) 
 #rqDirectProjectButton{width:auto!important;white-space:normal!important;font-size:12px!important;padding:8px!important}
 #cutProjectsPanel:not([hidden]){display:block!important;position:relative;z-index:10;background:#2a233c;padding:12px;border:1px solid #bba0df;border-radius:12px}
 #cutProjectsPanel select{width:100%;min-height:44px}
-</style><style>.rq-safety-backup{margin:16px 0;padding:16px;border:2px solid #9570d0;border-radius:16px;background:#f7f3fc}.rq-safety-backup button{margin:5px 0!important}.rq-safety-backup small{display:block;line-height:1.5}</style></head><body><main><header><small>✨ PROFESSIONAL WORKSPACE</small><h1>RQ-crafted <span style="font-size:.55em;opacity:.9">STUDIO</span></h1><div>Version 6.9.0 · Schnittstudio</div></header><nav aria-label="Studio-Navigation"><button data-tab="workspace" class="alt">🏠 Studio</button><button data-tab="audioArchive" class="alt">🎵 Musik & Geräusche</button><button data-tab="film">🎬 Film</button><button data-tab="figures" class="alt">🐾 Figuren</button><button data-tab="backgrounds" class="alt">🌲 Hintergründe</button><button data-tab="preview" class="alt">▶ Vorschau</button><button data-tab="editor" class="alt">🎞️ Editor</button><button data-tab="cutStudio" class="alt">🎬 Schnittstudio</button><button data-tab="projects" class="alt">📁 Projekte</button></nav>
-<section id="workspace"><div id="rqProjectHome"><div class="rq-home-top"><div><div class="rq-home-brand">RQ-crafted <span>6.9.0</span></div><h2>Meine Projekte</h2></div><button id="rqNewProject" type="button">＋ Neu</button></div><div class="rq-home-actions"><button type="button" data-home-jump="film">Filmstudio</button><button type="button" data-home-jump="figures">Figuren</button><button type="button" data-home-jump="audioArchive">Musik &amp; Ton</button><button type="button" data-home-jump="projects">Backups</button></div><div id="rqHomeDraft" hidden></div><div id="rqProjectGallery" class="rq-project-gallery"></div><p class="rq-home-note">Projekte und Medien bleiben auf diesem Gerät. Sichere Projekte regelmäßig unter Backups.</p></div><div class="workspace-head"><div><span class="eyebrow">DEIN PRODUKTIONSSTUDIO</span><h2>Willkommen im Studio ✨</h2><p class="muted">Von der ersten Idee bis zum fertigen Film. Wähle deinen Arbeitsbereich oder setze dein aktuelles Projekt fort.</p></div><div class="workspace-badge">🎬 PRO</div></div><div class="workspace-grid"><button class="workspace-card" data-jump="figures"><span>🎭</span><strong>Charakterstudio</strong><small>Figuren, Referenzen und Charakterstimmen verwalten</small></button><button class="workspace-card" data-jump="film"><span>🎬</span><strong>Filmstudio</strong><small>Geschichte schreiben und Storyboard aufbauen</small></button><button class="workspace-card" data-jump="editor"><span>🎞️</span><strong>Postproduktion</strong><small>Zeitleiste, Bewegungen, Dialoge und Schnitt</small></button><button class="workspace-card" data-jump="audioArchive"><span>🎵</span><strong>Musik & Geräusche</strong><small>Deine Songs und Soundeffekte unabhängig vom Film speichern</small></button><button class="workspace-card" data-jump="projects"><span>📁</span><strong>Projektverwaltung</strong><small>Filme speichern, öffnen und sichern</small></button></div><div class="workspace-summary"><h3>📊 Projektübersicht</h3><div class="workspace-stats"><div><strong id="wsSceneCount">0</strong><small>Szenen</small></div><div><strong id="wsDuration">0 s</strong><small>Filmlänge</small></div><div><strong id="wsCharCount">4</strong><small>Figuren</small></div><div><strong id="wsProjectCount">0</strong><small>Gespeicherte Projekte</small></div></div><p class="muted" id="wsProjectName">Noch kein Storyboard geladen.</p><button id="wsContinue">▶ Aktuellen Film bearbeiten</button><button class="alt" id="wsPreview">👁️ Filmvorschau</button></div><div class="workspace-note"><strong>🔒 Aktueller Entwicklungsstand</strong><p>Diese Version ist ein lokaler Prototyp. Bilder und Projekte werden in diesem Browser gespeichert, nicht zwischen Geräten synchronisiert. Echte KI-Videoerzeugung, Cloud-Konten und serverseitiger Export sind noch nicht integriert. Erstelle regelmäßig Projekt-Backups.</p></div></section>
+</style><style>.rq-safety-backup{margin:16px 0;padding:16px;border:2px solid #9570d0;border-radius:16px;background:#f7f3fc}.rq-safety-backup button{margin:5px 0!important}.rq-safety-backup small{display:block;line-height:1.5}</style></head><body><main><header><small>✨ PROFESSIONAL WORKSPACE</small><h1>RQ-crafted <span style="font-size:.55em;opacity:.9">STUDIO</span></h1><div>Version 7.0.0 · Schnittstudio</div></header><nav aria-label="Studio-Navigation"><button data-tab="workspace" class="alt">🏠 Studio</button><button data-tab="audioArchive" class="alt">🎵 Musik & Geräusche</button><button data-tab="film">🎬 Film</button><button data-tab="figures" class="alt">🐾 Figuren</button><button data-tab="backgrounds" class="alt">🌲 Hintergründe</button><button data-tab="preview" class="alt">▶ Vorschau</button><button data-tab="editor" class="alt">🎞️ Editor</button><button data-tab="cutStudio" class="alt">🎬 Schnittstudio</button><button data-tab="projects" class="alt">📁 Projekte</button></nav>
+<section id="workspace"><div id="rqProjectHome"><div class="rq-home-top"><div><div class="rq-home-brand">RQ-crafted <span>7.0.0</span></div><h2>Meine Projekte</h2></div><button id="rqNewProject" type="button">＋ Neu</button></div><div class="rq-home-actions"><button type="button" data-home-jump="film">Filmstudio</button><button type="button" data-home-jump="figures">Figuren</button><button type="button" data-home-jump="audioArchive">Musik &amp; Ton</button><button type="button" data-home-jump="projects">Backups</button></div><div id="rqHomeDraft" hidden></div><div id="rqProjectGallery" class="rq-project-gallery"></div><p class="rq-home-note">Projekte und Medien bleiben auf diesem Gerät. Sichere Projekte regelmäßig unter Backups.</p></div><div class="workspace-head"><div><span class="eyebrow">DEIN PRODUKTIONSSTUDIO</span><h2>Willkommen im Studio ✨</h2><p class="muted">Von der ersten Idee bis zum fertigen Film. Wähle deinen Arbeitsbereich oder setze dein aktuelles Projekt fort.</p></div><div class="workspace-badge">🎬 PRO</div></div><div class="workspace-grid"><button class="workspace-card" data-jump="figures"><span>🎭</span><strong>Charakterstudio</strong><small>Figuren, Referenzen und Charakterstimmen verwalten</small></button><button class="workspace-card" data-jump="film"><span>🎬</span><strong>Filmstudio</strong><small>Geschichte schreiben und Storyboard aufbauen</small></button><button class="workspace-card" data-jump="editor"><span>🎞️</span><strong>Postproduktion</strong><small>Zeitleiste, Bewegungen, Dialoge und Schnitt</small></button><button class="workspace-card" data-jump="audioArchive"><span>🎵</span><strong>Musik & Geräusche</strong><small>Deine Songs und Soundeffekte unabhängig vom Film speichern</small></button><button class="workspace-card" data-jump="projects"><span>📁</span><strong>Projektverwaltung</strong><small>Filme speichern, öffnen und sichern</small></button></div><div class="workspace-summary"><h3>📊 Projektübersicht</h3><div class="workspace-stats"><div><strong id="wsSceneCount">0</strong><small>Szenen</small></div><div><strong id="wsDuration">0 s</strong><small>Filmlänge</small></div><div><strong id="wsCharCount">4</strong><small>Figuren</small></div><div><strong id="wsProjectCount">0</strong><small>Gespeicherte Projekte</small></div></div><p class="muted" id="wsProjectName">Noch kein Storyboard geladen.</p><button id="wsContinue">▶ Aktuellen Film bearbeiten</button><button class="alt" id="wsPreview">👁️ Filmvorschau</button></div><div class="workspace-note"><strong>🔒 Aktueller Entwicklungsstand</strong><p>Diese Version ist ein lokaler Prototyp. Bilder und Projekte werden in diesem Browser gespeichert, nicht zwischen Geräten synchronisiert. Echte KI-Videoerzeugung, Cloud-Konten und serverseitiger Export sind noch nicht integriert. Erstelle regelmäßig Projekt-Backups.</p></div></section>
 <section id="film"><h2>Neues Filmprojekt</h2><label for="title">Filmtitel</label><input id="title" value="Filou lernt Schuhe binden"><label for="story">Geschichte</label><textarea id="story">Filou kann seine Schuhe noch nicht binden. Molly zeigt ihm langsam, wie eine Schleife entsteht. Am Ende schafft Filou es selbst und beide freuen sich.</textarea><label for="duration">Filmlänge</label><select id="duration"><option value="30">30 Sekunden</option><option value="60" selected>60 Sekunden</option><option value="120">2 Minuten</option><option value="180">3 Minuten</option></select><label for="filmBg">Standardhintergrund</label><select id="filmBg"></select><label>Figuren auswählen</label><div class="chips" id="choices"></div><button id="make">✨ Storyboard erstellen</button><button id="loadExample" class="alt">🦊 Filou-Lernfilm laden (8 Szenen)</button><label for="importStoryboard">Eigenes Storyboard als JSON importieren</label><input id="importStoryboard" type="file" accept=".json,application/json"><p class="muted">Lade das fertige 60-Sekunden-Storyboard direkt oder importiere weitere Storyboard-JSON-Dateien. Deine bestehenden Figurenbilder bleiben erhalten.</p><button id="save" class="alt">💾 Projekt speichern</button><div id="result" class="hidden"><h2 style="margin-top:20px">Dein Storyboard</h2><div id="scenes"></div><button id="exportText" class="alt">📄 Text herunterladen</button><button id="toPreview">▶ Vorschau ansehen</button></div><p class="muted">Der Storyboardgenerator ist regelbasiert, noch keine externe KI.</p></section>
 <section id="figures" class="hidden"><h2>🐾 Deine Figurenbibliothek</h2><p class="muted">Jede Figur hat jetzt ihre eigenen Upload-Felder direkt in ihrer Figurenkarte. Die Bilder werden verkleinert und nur in diesem Browser gespeichert. Viele Bilder können den lokalen Speicher füllen.</p><div class="cards" id="characterCards"></div><h2 style="margin-top:22px">➕ Neue Figur erstellen / ausgewählte Figur bearbeiten</h2><p class="muted">Für Filou, Molly, Brumml und Merle kannst du die Bilder direkt oben in der jeweiligen Figurenkarte hochladen. Das Formular hier ist für neue Figuren oder für die Bearbeitung einer ausgewählten Figur.</p><input type="hidden" id="charId"><label for="charName">Name</label><input id="charName" placeholder="z. B. Luna"><label for="charDesc">Aussehen und Persönlichkeit</label><textarea id="charDesc" placeholder="z. B. neugieriges lila Einhorn mit blauen Augen"></textarea><label for="charVoice">Stimme</label><select id="charVoice"><option value="hell">Hell und lebhaft</option><option value="sanft">Sanft und freundlich</option><option value="ruhig">Ruhig und gemütlich</option></select><label for="charImage">Hauptreferenzbild vom iPhone auswählen</label><input type="file" id="charImage" accept="image/*"><label for="charExtra">Weitere Referenzbilder (Vorderseite, Seite, Rückseite, Mimik)</label><input type="file" id="charExtra" accept="image/*" multiple><div id="charExtraPreview" class="cards"></div><p class="muted">Tipp: Verwende deine Original-Referenzbilder. Das Foto bleibt lokal; es wird nicht auf GitHub hochgeladen.</p><button id="saveChar">Figur speichern</button><button id="resetChar" class="alt">Eingaben leeren</button><p id="charStatus" class="muted"></p></section>
 <section id="backgrounds" class="hidden">
@@ -345,7 +345,7 @@ body:has(#cutStudio:not(.hidden)) main>header,body:has(#cutStudio:not(.hidden)) 
 <div class="rq-archive-tabs"><button type="button" id="rqArchiveMusicTab">🎵 Musik</button><button type="button" id="rqArchiveFxTab" class="alt">🔊 Geräusche</button></div>
 <div class="rq-mobile-import"><button type="button" id="rqChooseAudio">＋ Datei vom iPhone hinzufügen</button><p class="muted">Öffnet die Dateien-App. Wähle einen MP3-, M4A- oder WAV-Song aus.</p></div><div class="rq-folder-toolbar"><button type="button" id="rqNewFolder">📁 Neuer Ordner</button><button type="button" id="rqRenameFolder" class="alt">✏️ Umbenennen</button><button type="button" id="rqMoveFolder" class="alt">↪️ Verschieben</button><button type="button" id="rqDeleteFolder" class="alt">🗑️ Ordner löschen</button></div><div class="rq-library-tools"><input id="rqLibrarySearch" type="search" placeholder="🔎 Songs und Geräusche suchen …" aria-label="Bibliothek durchsuchen"><select id="rqLibrarySort" aria-label="Dateien sortieren"><option value="new">Neueste zuerst</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="old">Älteste zuerst</option></select><label class="rq-fav-filter"><input type="checkbox" id="rqOnlyFavorites"> ⭐ Nur Favoriten</label></div><div class="rq-folder-explorer"><aside id="rqFolderTree" aria-label="Ordnernavigation"></aside><div class="rq-folder-content"><div id="rqFolderBreadcrumb"></div><div id="rqArchiveMusicPane"><h3>🎵 Gespeicherte Songs</h3><label for="rqArchiveMusicFiles">＋ Musik dauerhaft speichern (MP3, M4A, WAV …)</label><input type="file" id="rqArchiveMusicFiles" accept="audio/*,.mp3,.m4a,.wav,.aac,.aiff,.caf" multiple><div id="rqArchiveMusicList"></div><p class="muted">Songs können auch direkt aus der Musikbibliothek des Schnittstudios hier erscheinen.</p></div>
 <div id="rqArchiveFxPane" hidden><h3>🔊 Meine Geräusche</h3><label for="rqArchiveFxFiles">＋ Geräusche speichern</label><input type="file" id="rqArchiveFxFiles" accept="audio/*,.mp3,.m4a,.wav,.aac,.aiff,.caf" multiple><div id="rqArchiveFxList"></div><p class="muted">Hier kannst du zum Beispiel Vogelgezwitscher, Lachen, Schritte oder Windgeräusche für spätere Filme sammeln.</p></div>
-</div></div><div id="rqWavePanel" class="rq-wave-panel" hidden><h3>🎧 Musikvorschau</h3><strong id="rqWaveName"></strong><canvas id="rqWaveCanvas" width="900" height="180" aria-label="Wellenform der Audiodatei"></canvas><div class="rq-wave-controls"><button type="button" id="rqWaveToggle">▶ Abspielen</button><button type="button" id="rqWaveBack">↶ 5 s</button><button type="button" id="rqWaveForward">5 s ↷</button><span id="rqWaveTime">0:00 / 0:00</span></div><input type="range" id="rqWaveSeek" min="0" max="1000" value="0" aria-label="Abspielposition"><p class="muted" id="rqWaveHint">Tippe auf die Wellenform, um an eine Stelle zu springen. Die Vorschau verändert die Originaldatei nicht.</p></div><p id="rqArchiveStatus" role="status" aria-live="polite"></p><small class="muted">Die Dateien werden lokal auf diesem Gerät gespeichert. Originaldateien behalten! Keine automatische Synchronisierung mit anderen Geräten.</small></section><section id="projects" class="hidden"><h2>📁 Gespeicherte Projekte</h2><div id="projectList"></div><div class="rq-safety-backup"><strong>💜 Filou-Projekt retten</strong><p>Wenn dein Projekt als „0 Szenen“ angezeigt wird, importiere deine Rettungsdatei über „Projekt-Backup importieren“. Bestehende Projekte bleiben erhalten. Danach wähle die Kopie mit 8 Szenen und tippe „Im Schnittstudio bearbeiten“.</p></div><div id="rqProjectHealth" class="rq-safety-backup"><strong>🔎 Projektprüfung</strong><p>Zeigt alle gespeicherten Projektkopien und ihre Szenenanzahl. Es werden keine Daten verändert.</p><button type="button" id="rqProjectHealthRefresh">Projekte prüfen</button><div id="rqProjectHealthResults"></div></div><div class="rq-safety-backup"><h3>🔐 Sicherheitskopien</h3><p>Vor einem Update kannst du deine Projekte und deine Musik auf deinem iPhone sichern. Die Sicherungen werden als Dateien heruntergeladen und verändern deine aktuellen Projekte nicht.</p><button type="button" id="rqSafeProjects">⬇️ Projekte & Figuren sichern</button><button type="button" id="rqSafeAudio">⬇️ Musik & Geräusche sichern</button><hr><label for="rqSafeProjectsRestore">📂 Projekt-Backup importieren (ohne vorhandene Projekte zu löschen)</label><input id="rqSafeProjectsRestore" type="file" accept=".json,application/json"><label for="rqSafeAudioRestore">🎵 Musik-Backup importieren (ohne vorhandene Musik zu löschen)</label><input id="rqSafeAudioRestore" type="file" accept=".json,application/json"><p id="rqSafeStatus" role="status" aria-live="polite"></p><small>Bewahre die heruntergeladenen Dateien sicher in „Dateien“ oder iCloud Drive auf. Große Musikbibliotheken können umfangreiche Sicherungsdateien erzeugen. Suno-Links und Ordner werden im Musik-Backup mitgesichert.</small></div><button id="backup" class="alt">⬇️ Projekte & Figuren sichern (JSON)</button><label for="restore">Gesicherte JSON-Datei wiederherstellen</label><input type="file" id="restore" accept=".json,application/json"><p class="muted">Wichtig: Browserdaten können gelöscht werden. Sichere deine Arbeit regelmäßig als JSON-Datei in „Dateien“ oder iCloud Drive.</p></section><p class="muted" id="status"></p></main>
+</div></div><div id="rqWavePanel" class="rq-wave-panel" hidden><h3>🎧 Musikvorschau</h3><strong id="rqWaveName"></strong><canvas id="rqWaveCanvas" width="900" height="180" aria-label="Wellenform der Audiodatei"></canvas><div class="rq-wave-controls"><button type="button" id="rqWaveToggle">▶ Abspielen</button><button type="button" id="rqWaveBack">↶ 5 s</button><button type="button" id="rqWaveForward">5 s ↷</button><span id="rqWaveTime">0:00 / 0:00</span></div><input type="range" id="rqWaveSeek" min="0" max="1000" value="0" aria-label="Abspielposition"><p class="muted" id="rqWaveHint">Tippe auf die Wellenform, um an eine Stelle zu springen. Die Vorschau verändert die Originaldatei nicht.</p></div><p id="rqArchiveStatus" role="status" aria-live="polite"></p><small class="muted">Die Dateien werden lokal auf diesem Gerät gespeichert. Originaldateien behalten! Keine automatische Synchronisierung mit anderen Geräten.</small></section><section id="projects" class="hidden"><h2>📁 Gespeicherte Projekte</h2><div id="projectList"></div><div class="rq-safety-backup"><strong>💜 Filou-Projekt retten</strong><p>Wenn dein Projekt als „0 Szenen“ angezeigt wird, importiere deine Rettungsdatei über „Projekt-Backup importieren“. Bestehende Projekte bleiben erhalten. Danach wähle die Kopie mit 8 Szenen und tippe „Im Schnittstudio bearbeiten“.</p></div><div id="rqProjectHealth" class="rq-safety-backup"><strong>🔎 Projektprüfung</strong><p>Zeigt alle gespeicherten Projektkopien und ihre Szenenanzahl. Es werden keine Daten verändert.</p><button type="button" id="rqProjectHealthRefresh">Projekte prüfen</button><div id="rqProjectHealthResults"></div></div><div class="rq-safety-backup"><h3>🔐 Sicherheitskopien</h3><p>Vor einem Update kannst du deine Projekte und deine Musik auf deinem iPhone sichern. Die Sicherungen werden als Dateien heruntergeladen und verändern deine aktuellen Projekte nicht.</p><div class="rq-full-backup"><h3>Vollsicherung</h3><p>Gesicherte Projekte mit Foto- und Video-Originalen, Figuren, Musik, Geräuschen, Ordnern und Suno-Links in einer Datei. Vorher den aktuellen Film sichern.</p><button type="button" id="rqFullBackup">⬇️ Vollsicherung erstellen</button><label for="rqFullRestore">Vollsicherung importieren (.rqbackup)</label><input id="rqFullRestore" type="file" accept=".rqbackup,application/octet-stream"><p id="rqFullStatus" role="status" aria-live="polite"></p><small>Zum Gerätewechsel die Datei in iCloud Drive oder einem anderen privaten Ordner speichern. Vorhandene Projekte bleiben erhalten.</small></div><details><summary>Einzelne JSON-Sicherungen (bisherige Funktionen)</summary><button type="button" id="rqSafeProjects">⬇️ Projekte & Figuren sichern</button><button type="button" id="rqSafeAudio">⬇️ Musik & Geräusche sichern</button><hr><label for="rqSafeProjectsRestore">📂 Projekt-Backup importieren (ohne vorhandene Projekte zu löschen)</label><input id="rqSafeProjectsRestore" type="file" accept=".json,application/json"><label for="rqSafeAudioRestore">🎵 Musik-Backup importieren (ohne vorhandene Musik zu löschen)</label><input id="rqSafeAudioRestore" type="file" accept=".json,application/json"><p id="rqSafeStatus" role="status" aria-live="polite"></p><small>Bewahre die heruntergeladenen Dateien sicher in „Dateien“ oder iCloud Drive auf. Große Musikbibliotheken können umfangreiche Sicherungsdateien erzeugen. Suno-Links und Ordner werden im Musik-Backup mitgesichert.</small></details></div><button id="backup" class="alt">⬇️ Projekte & Figuren sichern (JSON)</button><label for="restore">Gesicherte JSON-Datei wiederherstellen</label><input type="file" id="restore" accept=".json,application/json"><p class="muted">Wichtig: Browserdaten können gelöscht werden. Sichere deine Arbeit regelmäßig als JSON-Datei in „Dateien“ oder iCloud Drive.</p></section><p class="muted" id="status"></p></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
@@ -2032,7 +2032,7 @@ function rqOpenCutTool(mode,force=true){
  const quick=$('cutQuickPanel'),audio=cut.querySelector('.cut-audio-import'),subs=cut.querySelector('.cut-subtitle-panel');drawer.append(quick,audio,subs);dock.append(toolbar);
  const names={timeline:['⌖','Zeit'],audio:['♫','Musik'],fx:['◉','Geräusche'],subtitle:['T','Text'],scene:['▣','Szene'],motion:['↝','Bewegung'],transition:['◐','Blende']};
  for(const [mode,[symbol,label]] of Object.entries(names)){let b=toolbar.querySelector('[data-cut-tool="'+mode+'"]');if(!b){b=document.createElement('button');b.type='button';b.dataset.cutTool=mode}b.innerHTML='<span aria-hidden="true">'+symbol+'</span>'+label;b.setAttribute('aria-label',label);toolbar.append(b);b.onclick=()=>rqOpenCutTool(mode,false)}
- cut.querySelector('.cut-header h2').textContent='RQ-crafted · Schnitt 6.9.0';const editor=cut.querySelector('.cut-header button.alt');editor.textContent='Editor';editor.setAttribute('aria-label','Editor öffnen');const history=document.createElement('div');history.className='rq-history';history.innerHTML='<button id="rqUndoAudio" type="button" aria-label="Audio rückgängig" title="Audio rückgängig">↶</button><button id="rqRedoAudio" type="button" aria-label="Audio wiederholen" title="Audio wiederholen">↷</button>';editor.before(history);$('rqUndoAudio').onclick=()=>rqHistoryStep(false);$('rqRedoAudio').onclick=()=>rqHistoryStep(true);rqHistoryRefresh();$('cutProjectsToggle').textContent='Projekt ▾';$('cutQuickSave').textContent='Sichern';
+ cut.querySelector('.cut-header h2').textContent='RQ-crafted · Schnitt 7.0.0';const editor=cut.querySelector('.cut-header button.alt');editor.textContent='Editor';editor.setAttribute('aria-label','Editor öffnen');const history=document.createElement('div');history.className='rq-history';history.innerHTML='<button id="rqUndoAudio" type="button" aria-label="Audio rückgängig" title="Audio rückgängig">↶</button><button id="rqRedoAudio" type="button" aria-label="Audio wiederholen" title="Audio wiederholen">↷</button>';editor.before(history);$('rqUndoAudio').onclick=()=>rqHistoryStep(false);$('rqRedoAudio').onclick=()=>rqHistoryStep(true);rqHistoryRefresh();$('cutProjectsToggle').textContent='Projekt ▾';$('cutQuickSave').textContent='Sichern';
  // Reuse all original inputs and existing event handlers.
  const music=document.createElement('div');music.id='rqCutMusicPane';const fx=document.createElement('div');fx.id='rqCutFxPane';const library=audio.querySelector('.rq-library');const musicControls=document.createElement('details');musicControls.className='rq-audio-extra';musicControls.innerHTML='<summary>Musikmischung & Hintergrundmusik</summary>';const fxControls=document.createElement('div');fxControls.className='cut-audio-mixer';
  const take=(id,target)=>{const e=$(id);if(!e)return;const block=e.closest('label')||e;target.append(block)};const labelAndInput=(id,target)=>{const e=$(id);if(!e)return;const label=audio.querySelector('label[for="'+id+'"]');if(label)target.append(label);target.append(e)};
@@ -2144,7 +2144,7 @@ function rqRenderProjectGallery(){
 .cut-selected-clip .rq-music-caption{left:16px;right:16px}
 .rq-trim-left{left:0;border-radius:3px 0 0 3px}.rq-trim-right{right:0;border-radius:0 3px 3px 0}
 #cutStudio #rqClipActions button{padding:5px 7px!important}
-</style><script id="rq670-audio">/* RQ-crafted 6.9.0: non-destructive clip edits. Original audio blobs remain untouched. */
+</style><script id="rq670-audio">/* RQ-crafted 7.0.0: non-destructive clip edits. Original audio blobs remain untouched. */
 function rqRoundAudio(value){return Math.round(value*1000000)/1000000}
 function rqMusicSourceDuration(c){return Math.max(0,Number(c.sourceDuration)||((Number(c.sourceOffset)||0)+c.duration))}
 function rqAudioClamp(n,min,max){return rqRoundAudio(Math.min(Math.max(min,max),Math.max(min,n)))}
@@ -2221,7 +2221,7 @@ function rqPaintClipWaveforms(root){
 #cutStudio .rq-visual-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}#cutStudio .rq-visual-fields label{min-width:0}
 #cutStudio .rq-scene-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.58;pointer-events:none}#cutStudio .pro-scene:has(.rq-scene-thumb) .lms-scene-caption{position:relative;z-index:2;background:#100e18ba;padding:2px 4px;border-radius:4px}
 .rq-visual-backup-note{font-size:10px!important;color:#a6a6b8!important;margin:14px 0!important;line-height:1.4}
-</style><script id="rq680-media">/* RQ-crafted 6.9.0. Visual media is stored on the device, not uploaded to Pages. */
+</style><script id="rq680-media">/* RQ-crafted 7.0.0. Visual media is stored on the device, not uploaded to Pages. */
 const rqVisualFiles=new Map(),rqVisualURLs=new Map();
 let rqVisualBusy=false,rqVisualImportMode='append';
 function rqVisualDB(){return new Promise((ok,bad)=>{const req=indexedDB.open('rq-crafted-visual-media-v1',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('media'))req.result.createObjectStore('media',{keyPath:'id'})};req.onerror=()=>bad(req.error||Error('Medienspeicher nicht verfügbar'));req.onblocked=()=>bad(Error('Andere RQ-crafted-Tabs bitte schließen'));req.onsuccess=()=>{const db=req.result;db.onversionchange=()=>db.close();ok(db)}})}
@@ -2321,7 +2321,7 @@ function rqExportVisualFrame(ctx,list,index,sc,local){
  const homeStatus=document.createElement('small');homeStatus.id='rqHomeMediaStatus';homeStatus.setAttribute('aria-live','polite');$('rqProjectGallery').before(homeStatus);
  const add=document.createElement('button');add.id='rqAddVisual';add.type='button';add.textContent='＋';add.title='Fotos oder Videos hinzufügen';add.setAttribute('aria-label','Fotos oder Videos hinzufügen');$('cutQuickSave').before(add);add.onclick=()=>rqPickVisual('append');
  const status=document.createElement('small');status.id='rqMediaStatus';status.setAttribute('aria-live','polite');$('cutStudioMount').before(status);
- const note=document.createElement('p');note.className='muted rq-visual-backup-note';note.textContent='Projekt- und Audio-JSON-Backups enthalten importierte Foto- und Video-Originale noch nicht. Bitte Originaldateien separat aufbewahren.';$('rqSafeProjects')?.before(note);
+ const note=document.createElement('p');note.className='muted rq-visual-backup-note';note.textContent='Die Vollsicherung enthält auch Foto- und Video-Originale. Die bisherigen JSON-Sicherungen enthalten diese Originale nicht.';$('rqSafeProjects')?.before(note);
  }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
 </script><style id="rq690-clip-css">
 #cutStudio #cutDrawer .rq-scene-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:2px 0 6px}
@@ -2399,4 +2399,228 @@ function rqBindSceneActions(sc,index){
 }
 
 (function(){function init(){const add=$('subtitleAdd');if(!add)return;const cancel=document.createElement('button');cancel.type='button';cancel.id='rqSubCancel';cancel.className='alt';cancel.textContent='Abbrechen';cancel.hidden=true;cancel.onclick=()=>{rqResetSubEdit();renderSubtitleItems()};add.after(cancel)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
+</script><style>.rq-full-backup{padding:10px 12px;border:1px solid #aa91d9;border-radius:12px;background:rgba(160,134,215,.12);margin:10px 0}.rq-full-backup h3{margin:0 0 6px}.rq-full-backup p{font-size:13px;margin:6px 0}.rq-full-backup label{display:block;font-size:13px;margin-top:8px}.rq-full-backup #rqFullStatus{overflow-wrap:anywhere;font-weight:600}.rq-safety-backup details{margin:12px 0}.rq-safety-backup summary{cursor:pointer;font-size:13px}</style><script>/* Portable local backup, v1. Header + UTF-8 manifest + original binary assets.
+   Never overwrite an existing project or asset. No network calls. */
+const rqFullMagic='RQBACK01',rqFullMaxManifest=32*1024*1024,rqFullStores=['media','songs','effects'];
+const rqFullKeys=['lms_v02','rq-crafted-folders-v1','rq-crafted-suno-links-v1'];
+const rqFullDefaultFolders=[{id:'music-ideas',name:'💡 Filmideen',parent:'songs'},{id:'music-spring',name:'🌷 Frühlingslieder',parent:'songs'},{id:'fx-nature',name:'🌿 Naturgeräusche',parent:'effects'}];
+const rqFullObject=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+const rqFullId=x=>typeof x==='string'&&/^[\p{L}\p{N}_. -]{1,180}$/u.test(x)&&!['__proto__','constructor','prototype'].includes(x);
+const rqFullImage=x=>x==null||x===''||(typeof x==='string'&&/^data:image\/(?:png|jpe?g|webp|gif|bmp|avif|heic|heif);base64,[A-Za-z0-9+/=\r\n]+$/i.test(x));
+const rqFullKey=(store,id)=>store+'|'+id;
+const rqFullNewId=()=> 'restore-'+crypto.randomUUID();
+const rqFullCanonical=x=>Array.isArray(x)?'['+x.map(rqFullCanonical).join(',')+']':rqFullObject(x)?'{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+rqFullCanonical(x[k])).join(',')+'}':JSON.stringify(x);
+function rqFullRead(key,fallback){const s=localStorage.getItem(key);return s===null?structuredClone(fallback):JSON.parse(s)}
+function rqFullRefs(d){
+ const refs=new Map();
+ function add(store,id,name){if(!rqFullId(id))throw Error('Ungültiger Medienverweis');refs.set(rqFullKey(store,id),{store,id,name:String(name||id)})}
+ for(const p of d.projects){
+  for(const s of p.scenes||[])if(s.rqMedia)add('media',s.rqMedia.id,s.rqMedia.name);
+  for(const a of p.rqAudioTracks||[])add('songs',a.id,a.name);
+  for(const a of p.rqSceneAudio||[])add('effects',a.id,a.name);
+  if(p.rqBackgroundMusic)add('songs',p.rqBackgroundMusic.id,p.rqBackgroundMusic.name);
+ }
+ return refs;
+}
+function rqFullValidateData(d){
+ if(!rqFullObject(d)||!Array.isArray(d.projects)||!Array.isArray(d.characters)||!Array.isArray(d.backgrounds))throw Error('Ungültige Projektdaten');
+ for(const list of [d.characters,d.backgrounds]){
+  const ids=new Set();
+  for(const item of list){if(!rqFullObject(item)||!rqFullId(item.id)||ids.has(item.id)||typeof item.name!=='string'||!rqFullImage(item.image)|| (item.references!==undefined&&(!Array.isArray(item.references)||!item.references.every(rqFullImage))))throw Error('Ungültige Figur oder Hintergrund');ids.add(item.id)}
+ }
+ for(const p of d.projects){
+  if(!rqFullObject(p)||typeof p.title!=='string'||(p.scenes!==undefined&&!Array.isArray(p.scenes)))throw Error('Ungültiges Projekt');
+  for(const list of [p.people,p.subtitles,p.rqAudioTracks,p.rqSceneAudio])if(list!==undefined&&!Array.isArray(list))throw Error('Ungültige Projektspur');
+  if(p.people&&!p.people.every(rqFullId))throw Error('Ungültige Figurenverweise');
+  for(const s of p.scenes||[]){
+   if(!rqFullObject(s)||!Number.isFinite(s.start)||!Number.isFinite(s.end)||s.start<0||s.end<=s.start||!rqFullImage(s.startImage)||!rqFullImage(s.endImage))throw Error('Ungültige Szene');
+   if(s.rqMedia&&(!rqFullObject(s.rqMedia)||!['video','image'].includes(s.rqMedia.kind)||!rqFullImage(s.rqMedia.poster)||['sourceDuration','offset','rate','volume'].some(k=>s.rqMedia[k]!==undefined&&!Number.isFinite(s.rqMedia[k]))))throw Error('Ungültiger Medienclip');
+   for(const k of ['layout','voiceOffsets'])if(s[k]!==undefined&&(!rqFullObject(s[k])||!Object.keys(s[k]).every(rqFullId)))throw Error('Ungültige Szenenzuordnung');
+   for(const l of Object.values(s.layout||{}))if(!rqFullObject(l)||['x','y','size'].some(k=>l[k]!==undefined&&!Number.isFinite(l[k])))throw Error('Ungültige Figurenposition');
+   if(Object.values(s.voiceOffsets||{}).some(x=>!Number.isFinite(x)))throw Error('Ungültiger Stimmeneinsatz');
+   for(const k of ['actorScale','visualFadeIn','visualFadeOut','fxOffset','fxVolume'])if(s[k]!==undefined&&!Number.isFinite(s[k]))throw Error('Ungültige Szeneneinstellung');
+   if(s.motionCues!==undefined&&(!Array.isArray(s.motionCues)||!s.motionCues.every(c=>rqFullObject(c)&&rqFullId(c.character))))throw Error('Ungültige Bewegungszuordnung');
+  }
+  for(const s of p.subtitles||[])if(!rqFullObject(s)||typeof s.text!=='string'||!Number.isFinite(s.start)||!Number.isFinite(s.duration)||s.start<0||s.duration<=0)throw Error('Ungültiger Untertitel');
+  for(const a of p.rqAudioTracks||[])if(!rqFullObject(a)||!rqFullId(a.id)||!Number.isFinite(a.start)||!Number.isFinite(a.duration)||a.start<0||a.duration<=0)throw Error('Ungültige Musikspur');
+  for(const a of p.rqSceneAudio||[])if(!rqFullObject(a)||!rqFullId(a.id)||!['fx','voice','scene'].includes(a.kind)||typeof a.key!=='string'||!/^\d+(?::[\p{L}\p{N}_. -]+)?$/u.test(a.key))throw Error('Ungültige Szenen-Audiospur');
+ }
+ return rqFullRefs(d)
+}
+function rqFullValidateExtras(folders,links){
+ if(!Array.isArray(folders)||!Array.isArray(links))throw Error('Ungültige Bibliothek');
+ const ids=new Set(['songs','effects']);
+ for(const f of folders){if(!rqFullObject(f)||!rqFullId(f.id)||ids.has(f.id)||!rqFullId(f.parent)||typeof f.name!=='string')throw Error('Ungültiger Musikordner');ids.add(f.id)}
+ const parents=new Map(folders.map(f=>[f.id,f.parent]));
+ for(const f of folders){const seen=new Set([f.id]);let parent=f.parent;while(parents.has(parent)){if(seen.has(parent))throw Error('Kreis in Ordnerstruktur');seen.add(parent);parent=parents.get(parent)}if(!['songs','effects'].includes(parent))throw Error('Unbekannter übergeordneter Ordner')}
+ for(const link of links){let u;try{u=new URL(link)}catch{throw Error('Ungültiger Suno-Link')}if(u.protocol!=='https:'||!['suno.com','www.suno.com'].includes(u.hostname))throw Error('Ungültiger Suno-Link')}
+}
+async function rqFullHash(blob){
+ // Hash each 4 MiB piece, then hash the concatenated SHA-256 digests.
+ // Avoid materializing a complete large video in JS memory.
+ const size=4*1024*1024,parts=new Uint8Array(32*Math.ceil(blob.size/size));
+ for(let pos=0,n=0;pos<blob.size;pos+=size,n++)parts.set(new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.slice(pos,pos+size).arrayBuffer())),n*32);
+ return [...new Uint8Array(await crypto.subtle.digest('SHA-256',parts))].map(x=>x.toString(16).padStart(2,'0')).join('');
+}
+function rqFullMeta(row,store){
+ const item={store,id:row.id,name:String(row.name||row.id),type:String(row.blob.type||row.type||''),size:row.blob.size,projectOnly:!!row.projectOnly};
+ if(store!=='media'){item.folderId=rqFullId(row.folderId)?row.folderId:store;item.favorite=!!row.favorite;if(typeof row.fingerprint==='string')item.fingerprint=row.fingerprint;if(Number.isFinite(row.savedAt))item.savedAt=row.savedAt}
+ return item
+}
+function rqFullTx(store,mode,fn){return store==='media'?rqVisualTx(mode,fn):rqAudioTx(store,mode,fn)}
+async function rqFullCollect(d,announce,folders,links){
+ const required=rqFullValidateData(d);rqFullValidateExtras(folders,links);
+ const rows=[],missing=new Map(required);
+ // Visual originals are collected only if linked to a saved project; audio includes library files.
+ for(const store of rqFullStores){
+  const all=await rqFullTx(store,'readonly',os=>os.getAll());
+  for(const row of all||[]){
+   const k=rqFullKey(store,row.id);
+   if(!required.has(k)&&(store==='media'||row.projectOnly))continue;
+   if(!rqFullId(row.id)||!(row.blob instanceof Blob)||!row.blob.size)continue;
+   rows.push({meta:rqFullMeta(row,store),blob:row.blob});missing.delete(k);
+  }
+ }
+ const absent=[...missing.values()];
+ if(absent.length&&!confirm(absent.length+' verknüpfte Originaldatei(en) fehlen auf diesem Gerät. Nur eine unvollständige Sicherung erstellen?\n'+absent.slice(0,8).map(x=>x.name).join('\n')))throw Error('Sicherung abgebrochen. Fehlende Originale bitte erneut hinzufügen.');
+ for(let i=0;i<rows.length;i++){announce('Prüfe Datei '+(i+1)+' von '+rows.length+' …');rows[i].meta.hash=await rqFullHash(rows[i].blob)}
+ return {manifest:{format:'rq-crafted-full-backup',version:1,createdAt:new Date().toISOString(),data:d,folders,links,assets:rows.map(x=>x.meta),missing:absent},blobs:rows.map(x=>x.blob)}
+}
+function rqFullPack(manifest,blobs){
+ const body=new TextEncoder().encode(JSON.stringify(manifest));if(body.byteLength>rqFullMaxManifest)throw Error('Projektdaten zu groß');
+ const header=new Uint8Array(12);header.set(new TextEncoder().encode(rqFullMagic));new DataView(header.buffer).setUint32(8,body.byteLength,false);
+ return new Blob([header,body,...blobs],{type:'application/octet-stream'})
+}
+async function rqFullUnpack(file,announce=()=>{}){
+ if(file.size<12)throw Error('Datei ist zu kurz');
+ const header=new Uint8Array(await file.slice(0,12).arrayBuffer());
+ if(new TextDecoder().decode(header.slice(0,8))!==rqFullMagic)throw Error('Keine RQ-crafted-Vollsicherung');
+ const length=new DataView(header.buffer).getUint32(8,false);if(!length||length>rqFullMaxManifest||12+length>file.size)throw Error('Beschädigter Dateiindex');
+ const m=JSON.parse(await file.slice(12,12+length).text());
+ if(!rqFullObject(m)||m.format!=='rq-crafted-full-backup'||m.version!==1||!Array.isArray(m.assets)||!Array.isArray(m.missing))throw Error('Unbekanntes Backup-Format');
+ const refs=rqFullValidateData(m.data);rqFullValidateExtras(m.folders,m.links);
+ const records=[],seen=new Set();let offset=12+length;
+ for(const a of m.assets){
+  if(!rqFullObject(a)||!rqFullStores.includes(a.store)||!rqFullId(a.id)||typeof a.name!=='string'||typeof a.type!=='string'||!Number.isSafeInteger(a.size)||a.size<=0||!/^([a-f0-9]{64})$/.test(a.hash)||offset+a.size>file.size)throw Error('Beschädigter Medienindex');
+  const k=rqFullKey(a.store,a.id);if(seen.has(k))throw Error('Doppelte Medienkennung');seen.add(k);
+  const blob=file.slice(offset,offset+a.size,a.type);offset+=a.size;records.push({meta:a,blob})
+ }
+ if(offset!==file.size)throw Error('Dateigröße stimmt nicht – Sicherung beschädigt');
+ const missing=new Set();
+ for(const a of m.missing){const k=rqFullKey(a?.store,a?.id);if(!refs.has(k)||seen.has(k)||missing.has(k))throw Error('Ungültiger Eintrag für fehlende Medien');missing.add(k)}
+ for(const k of refs.keys())if(!seen.has(k)&&!missing.has(k))throw Error('Verknüpfte Originaldatei fehlt in der Sicherung');
+ for(let i=0;i<records.length;i++){announce('Überprüfe Datei '+(i+1)+' von '+records.length+' …');if(await rqFullHash(records[i].blob)!==records[i].meta.hash)throw Error('Beschädigte Datei: '+records[i].meta.name)}
+ return {manifest:m,records}
+}
+function rqFullMergeCatalog(current,incoming){
+ const merged=structuredClone(current),map=new Map();
+ for(const item of incoming){
+  const local=merged.find(x=>x.id===item.id);
+  if(!local){merged.push(structuredClone(item));map.set(item.id,item.id);continue}
+  if(rqFullCanonical(local)===rqFullCanonical(item)){map.set(item.id,item.id);continue}
+  // Keep different definitions even for the same ID; reuse a previous matching imported copy.
+  const comparable=x=>{const {id,...rest}=x;return rqFullCanonical(rest)};
+  const match=merged.find(x=>comparable(x)===comparable(item));
+  const id=match?.id||rqFullNewId();
+  if(!match)merged.push({...structuredClone(item),id});
+  map.set(item.id,id);
+ }
+ return {merged,map}
+}
+function rqFullRemapProject(source,characters,backgrounds,assets){
+ const p=structuredClone(source),char=id=>characters.get(id)||id,bg=id=>backgrounds.get(id)||id,asset=(store,id)=>assets.get(rqFullKey(store,id))||id;
+ if(p.background!==undefined)p.background=bg(p.background);
+ if(p.people!==undefined)p.people=p.people.map(char);
+ for(const s of p.scenes||[]){
+  if(s.background!==undefined)s.background=bg(s.background);
+  for(const name of ['layout','voiceOffsets'])if(s[name])s[name]=Object.fromEntries(Object.entries(s[name]).map(([id,value])=>[char(id),value]));
+  for(const cue of s.motionCues||[])cue.character=char(cue.character);
+  if(s.rqMedia)s.rqMedia.id=asset('media',s.rqMedia.id);
+ }
+ for(const a of p.rqAudioTracks||[])a.id=asset('songs',a.id);
+ for(const a of p.rqSceneAudio||[]){a.id=asset('effects',a.id);if(a.kind==='voice'&&a.key.includes(':')){const [i,id]=a.key.split(':');a.key=i+':'+char(id)}}
+ if(p.rqBackgroundMusic)p.rqBackgroundMusic.id=asset('songs',p.rqBackgroundMusic.id);
+ return p
+}
+function rqFullMergeProjects(current,incoming,assets){
+ const c=rqFullMergeCatalog(current.characters,incoming.characters),b=rqFullMergeCatalog(current.backgrounds,incoming.backgrounds);
+ const seen=new Set(current.projects.map(rqFullCanonical)),fresh=[];
+ for(const raw of incoming.projects){const p=rqFullRemapProject(raw,c.map,b.map,assets);const signature=rqFullCanonical(p);if(!seen.has(signature)){fresh.push(p);seen.add(signature)}}
+ return {data:{...current,characters:c.merged,backgrounds:b.merged,projects:[...fresh,...current.projects]},fresh:fresh.length}
+}
+function rqFullMergeFolders(current,incoming){
+ const merged=structuredClone(current),ids=new Set(merged.map(f=>f.id));
+ // Existing folder definitions win; add only valid new paths with no cycles.
+ const pending=incoming.filter(f=>!ids.has(f.id));
+ let progress=true;
+ while(pending.length&&progress){progress=false;for(let i=pending.length-1;i>=0;i--){const f=pending[i];if(['songs','effects'].includes(f.parent)||ids.has(f.parent)){merged.push(structuredClone(f));ids.add(f.id);pending.splice(i,1);progress=true}}}
+ return merged
+}
+async function rqFullPrepareAssets(records,folders,announce){
+ const map=new Map(),add=[],folderIds=new Set(folders.map(f=>f.id));let reused=0;
+ for(let i=0;i<records.length;i++){
+  const {meta:a,blob}=records[i];announce('Vergleiche Datei '+(i+1)+' von '+records.length+' …');
+  const old=await rqFullTx(a.store,'readonly',os=>os.get(a.id));
+  let id=a.id;
+  if(old){if(old.blob instanceof Blob&&old.blob.size===blob.size&&old.blob.type===blob.type&&await rqFullHash(old.blob)===a.hash){map.set(rqFullKey(a.store,id),id);reused++;continue}id=rqFullNewId()}
+  map.set(rqFullKey(a.store,a.id),id);
+  const row={id,name:a.name,type:a.type,blob};
+  if(a.store!=='media')Object.assign(row,{projectOnly:!!a.projectOnly,folderId:folderIds.has(a.folderId)?a.folderId:a.store,favorite:!!a.favorite,savedAt:Number.isFinite(a.savedAt)?a.savedAt:Date.now(),fingerprint:typeof a.fingerprint==='string'?a.fingerprint:undefined});
+  add.push({store:a.store,row});
+ }
+ return {map,add,reused}
+}
+async function rqFullCommit(prepared,values,before,announce){
+ const added=[],written=[];
+ try{
+  for(const [i,{store,row}] of prepared.add.entries()){announce('Stelle Datei '+(i+1)+' von '+prepared.add.length+' wieder her …');await rqFullTx(store,'readwrite',os=>os.add(row));added.push({store,id:row.id})}
+  // Abort rather than overwrite changes from another tab during a long restore.
+  if(rqFullKeys.some((k,i)=>localStorage.getItem(k)!==before[i]))throw Error('Daten wurden in einem anderen Tab geändert. Bitte erneut versuchen.');
+  for(let i=0;i<rqFullKeys.length;i++){localStorage.setItem(rqFullKeys[i],values[i]);written.push(i)}
+ }catch(e){
+  for(const i of written.reverse())try{if(before[i]===null)localStorage.removeItem(rqFullKeys[i]);else localStorage.setItem(rqFullKeys[i],before[i])}catch{}
+  for(const {store,id} of added.reverse())try{await rqFullTx(store,'readwrite',os=>os.delete(id))}catch{}
+  throw e
+ }
+}
+(function(){
+ function init(){
+  const exportButton=$('rqFullBackup'),input=$('rqFullRestore'),status=$('rqFullStatus');if(!exportButton||!input)return;
+  const say=t=>status.textContent=t;let busy=false;
+  const begin=()=>{if(busy||rqAudioLoading||rqImporting||projectSaving||rendering){say('Bitte warte, bis der aktuelle Vorgang beendet ist.');return false}busy=true;exportButton.disabled=true;input.disabled=true;rqImporting++;rqHistoryRefresh();return true};
+  const end=()=>{busy=false;exportButton.disabled=false;input.disabled=false;rqImporting--;rqHistoryRefresh()};
+  exportButton.onclick=async()=>{
+   if(busy)return;
+   if(rqGalleryDirty()&&!confirm('Der offene Film enthält ungesicherte Änderungen. Nur die zuletzt gesicherten Projekte exportieren?'))return;
+   if(!begin())return;
+   try{
+    say('Sicherung wird vorbereitet …');
+    const saved=rqFullRead(rqFullKeys[0],data);if(!Array.isArray(saved.backgrounds))saved.backgrounds=structuredClone(data.backgrounds);
+    const folders=rqFullRead(rqFullKeys[1],rqFullDefaultFolders),links=rqFullRead(rqFullKeys[2],[]);
+    const {manifest,blobs}=await rqFullCollect(saved,say,folders,links),archive=rqFullPack(manifest,blobs);
+    const url=URL.createObjectURL(archive),a=document.createElement('a');a.href=url;a.download='RQ-crafted-Vollsicherung-'+new Date().toISOString().slice(0,10)+'.rqbackup';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),120000);
+    say(manifest.data.projects.length+' Projekte · '+blobs.length+' Originaldateien · '+(archive.size/1024/1024).toFixed(1)+' MB. '+(manifest.missing.length?'ACHTUNG: '+manifest.missing.length+' fehlende Originale. ':'')+'Bitte prüfe, ob die .rqbackup-Datei in „Dateien“ gespeichert wurde.');
+   }catch(e){say('Sicherung nicht erstellt: '+e.message)}finally{end()}
+  };
+  input.onchange=async()=>{
+   const file=input.files?.[0];input.value='';if(!file)return;
+   if(rqGalleryDirty()&&!confirm('Der offene Film hat ungesicherte Änderungen. Beim Wiederherstellen wird die App neu geladen. Trotzdem fortfahren?'))return;
+   if(!begin())return;let success=false;
+   try{
+    say('Sicherung wird gelesen …');
+    const {manifest:m,records}=await rqFullUnpack(file,say);
+    const before=rqFullKeys.map(k=>localStorage.getItem(k)),current=rqFullRead(rqFullKeys[0],data);
+    if(!Array.isArray(current.backgrounds))current.backgrounds=structuredClone(data.backgrounds);
+    const oldFolders=rqFullRead(rqFullKeys[1],rqFullDefaultFolders),oldLinks=rqFullRead(rqFullKeys[2],[]);
+    const folders=rqFullMergeFolders(oldFolders,m.folders),links=[...new Set([...oldLinks,...m.links])];
+    const prepared=await rqFullPrepareAssets(records,folders,say),merged=rqFullMergeProjects(current,m.data,prepared.map);
+    if(!confirm(merged.fresh+' zusätzliche Projekte und '+prepared.add.length+' Originaldateien importieren? '+prepared.reused+' identische Dateien werden wiederverwendet. '+(m.missing.length?'Die Sicherung enthält '+m.missing.length+' fehlende Originale. ':'')+'Vorhandene Projekte bleiben erhalten.')){say('Import abgebrochen.');return}
+    const values=[merged.data,folders,links].map(v=>JSON.stringify(v));
+    await rqFullCommit(prepared,values,before,say);
+    success=true;say('✓ '+merged.fresh+' Projekte und '+prepared.add.length+' Dateien wiederhergestellt. App wird neu geladen …');setTimeout(()=>location.reload(),800)
+   }catch(e){say('Wiederherstellung fehlgeschlagen: '+e.message+'. Vorhandene Projekte wurden nicht ersetzt.')}finally{if(!success)end()}
+  };
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()
+})();
 </script></body></html>
