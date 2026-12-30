@@ -3642,7 +3642,7 @@ function rqBindTitleTimeline(root,total){
  storyboard[0].rqMedia.volume=0;rqHistoryClear();studioPaint(.5);rqOpenCutTool('scene');
  const click=id=>{if(!$(id))throw Error('Fehlender Button: '+id);$(id).click()};
  const set=(id,value)=>{const el=$(id);if(!el)throw Error('Fehlendes Feld '+id);el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}))};
- $('cutQuickPanel').querySelector('[data-rq-scene-extra="range"]').click();set('rqRangeFrom','.5');set('rqRangeTo','1.5');set('rqRangeRate','.5');check(!$('rqRangeApply').disabled,'Teiltempo gültig');click('rqRangeApply');
+ $('cutQuickPanel').querySelector('[data-rq-scene-extra="range"]').click();set('rqRangeFrom','.5');set('rqRangeTo','1.5');set('rqRangeRate','0.5');check(!$('rqRangeApply').disabled,'Teiltempo gültig');click('rqRangeApply');
  check(storyboard.length===3&&studioTotal()===4&&storyboard[1].rqMedia.rate===.5&&storyboard[1].rqMedia.offset===.5&&storyboard[2].rqMedia.offset===1.5,'Teiltempo schneidet Original exakt');
  studioPaint(.6);rqOpenCutTool('transition');click('rqFadeJoin');set('rqJoinStyle','dissolve');set('rqJoinDuration','.3');click('cutApplyFade');
  await rqJoinPrepare(storyboard[0]).promise;studioPaint(.65);check($('studioSyncStage').querySelector('.rq-join-canvas')&&!$('studioSyncStage').querySelector('.rq-join-canvas').hidden,'Video zu Video Übergang sichtbar');
