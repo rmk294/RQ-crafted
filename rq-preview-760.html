@@ -3414,6 +3414,7 @@ function rqBindTitleTool(){
 #cutStudio .rq-scene-actions:has(button:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}
 #cutStudio .rq-range-rate{display:flex;align-items:center;gap:8px}#cutStudio .rq-range-rate label{flex:1}
 #cutStudio .rq-title-clip{touch-action:none!important;padding-inline:12px!important}#cutStudio .rq-title-clip-label{overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+#cutStudio .rq-title-clip .rq-trim-handle{display:block!important;background:#d6c3ef;color:#50346b;width:12px}#cutStudio .rq-title-clip .rq-trim-handle:after{background:#694394}
 #cutStudio .rq-muted{opacity:.55!important}#cutStudio .rq-muted .rq-music-caption::before{content:"Stumm · "}
 #cutStudio #cutDrawer[data-mode=audioClip]:not([hidden]),#cutStudio #cutDrawer[data-mode=bulkSubtitle]:not([hidden]){max-height:min(42dvh,355px)!important}
 #cutStudio #rqCaptionText{min-height:60px!important;resize:none}
@@ -3659,7 +3660,7 @@ function rqBindTitleTimeline(root,total){
  studioPaint(.5);click('rqQuickAudioLeft');check(rqMusicClips[0].start===.5&&rqMusicClips[0].duration===1.5&&rqMusicClips[0].sourceOffset===.5,'Audio am Zeiger trimmen');
  click('rqQuickAudioCopy');check(rqMusicClips.length===2&&rqMusicClips[1].muted,'Audioclip kopieren');
  click('rqQuickAudioMute');check(!rqMusicClips[1].muted,'Kopie unabhängig hörbar');
- studioPaint(1);rqOpenCutTool('title');click('rqTitleAdd');set('rqTitleText','TEST TITEL');set('rqTitleStart','1');set('rqTitleDuration','1.1');check(rqTitles.length===1&&document.querySelector('[data-rq-title-trim="right"]'),'Titelspur inklusive Schnittgriffen');
+ studioPaint(1);rqOpenCutTool('title');click('rqTitleAdd');set('rqTitleText','TEST TITEL');set('rqTitleStart','1');set('rqTitleDuration','1.1');check(rqTitles.length===1&&document.querySelector('[data-rq-title-trim="right"]')?.getBoundingClientRect().width>0,'Titelspur inklusive Schnittgriffen');
  const nt=rqTitleTrimLine(rqTitles[0],'move',.5,studioTotal());check(nt.start===1.5&&nt.duration===1.1,'Titel-Verschiebelogik');check(rqTitleTrimLine(nt,'right',.3,studioTotal()).duration===1.4,'Titel-Trimmlogik');
  click('rqTitleBulk');set('rqCaptionText','Hallo Welt\nZweite Zeile\nDritte Zeile');set('rqCaptionStart','0');set('rqCaptionEnd','5.5');click('rqCaptionGenerate');
  check(lmsSubtitles.length===3&&Math.abs(lmsSubtitles.at(-1).start+lmsSubtitles.at(-1).duration-5.5)<.001,'Text auf Filmzeit verteilt');
