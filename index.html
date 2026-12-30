@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7254b8"><title>RQ-crafted Studio – 7.5.0</title>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7254b8"><title>RQ-crafted Studio – 7.6.0</title>
 <style>
 :root{font-family:system-ui,-apple-system,sans-serif;color:#32254a;background:#f7f2ff}*{box-sizing:border-box}body{margin:0}main{max-width:750px;margin:auto;padding:16px 16px 60px}header{background:linear-gradient(125deg,#6f53b7,#bf86cb);color:white;border-radius:22px;padding:25px}h1{font-size:29px;margin:5px 0}h2{font-size:20px;margin:0 0 12px}p{line-height:1.5}nav{display:flex;gap:6px;overflow:auto;margin:14px 0}nav button{margin:0;white-space:nowrap;flex:1}section{background:white;border-radius:18px;padding:19px;margin:14px 0;box-shadow:0 4px 18px #33215b12}label{display:block;font-weight:650;margin:12px 0 5px}input,textarea,select{width:100%;font:inherit;border:1px solid #d5c8e7;border-radius:11px;padding:11px;background:white;color:#32254a}textarea{min-height:85px}button{font:inherit;font-weight:650;background:#7154b7;border:0;color:white;border-radius:11px;padding:11px 14px;margin:7px 4px 3px 0;cursor:pointer}button.alt{background:#eee7fa;color:#533e82}button.danger{background:#fbe8ee;color:#9a2e56}button:disabled{opacity:.45}.muted{color:#786d89;font-size:13px}.hidden{display:none!important}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:#f2ebfa;padding:8px 11px;border-radius:20px;font-weight:500;margin:0}.chip input{width:auto}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{border:1px solid #e6dcef;border-radius:14px;padding:10px;min-width:0}.avatar{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#f1eafa;display:grid;place-items:center;font-size:50px}.scene{border-left:4px solid #ac88d6;background:#faf7ff;border-radius:10px;padding:12px;margin:9px 0}.stage{position:relative;aspect-ratio:16/9;background:linear-gradient(#cce9ff 0 60%,#9cce99 60%);overflow:hidden;border-radius:15px;display:flex;align-items:flex-end;justify-content:center;gap:15px;padding:0 15px 20px}.actor{width:30%;max-width:170px;animation:bob 2.4s ease-in-out infinite;text-align:center}.actor:nth-child(2){animation-delay:.6s}.actor img{width:100%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 5px 5px #5554)}.actor .emoji{font-size:clamp(45px,12vw,110px)}.actor span{display:block;font-size:12px;background:#ffffffbd;border-radius:9px;padding:3px}.stage-caption{position:absolute;top:8px;left:8px;right:8px;text-align:center;background:#fff9;padding:5px;border-radius:8px;font-weight:700;font-size:13px}@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.row button{flex:initial}.pill{display:inline-block;background:#f2eafa;border-radius:20px;padding:5px 10px;margin:3px;font-size:13px}small{font-size:12px}#status{min-height:20px;color:#664c91}
 @keyframes lmsIdle{50%{transform:translateY(-8px)}}@keyframes lmsHop{50%{transform:translateY(-42px)}}@keyframes lmsWalk{25%{transform:translateX(-35px) rotate(-3deg)}75%{transform:translateX(35px) rotate(3deg)}}@keyframes lmsWave{50%{transform:rotate(9deg)}}
@@ -327,8 +327,8 @@ body:has(#cutStudio:not(.hidden)) main>header,body:has(#cutStudio:not(.hidden)) 
 #rqDirectProjectButton{width:auto!important;white-space:normal!important;font-size:12px!important;padding:8px!important}
 #cutProjectsPanel:not([hidden]){display:block!important;position:relative;z-index:10;background:#2a233c;padding:12px;border:1px solid #bba0df;border-radius:12px}
 #cutProjectsPanel select{width:100%;min-height:44px}
-</style><style>.rq-safety-backup{margin:16px 0;padding:16px;border:2px solid #9570d0;border-radius:16px;background:#f7f3fc}.rq-safety-backup button{margin:5px 0!important}.rq-safety-backup small{display:block;line-height:1.5}</style></head><body><main><header><small>✨ PROFESSIONAL WORKSPACE</small><h1>RQ-crafted <span style="font-size:.55em;opacity:.9">STUDIO</span></h1><div>Version 7.5.0 · Schnittstudio</div></header><nav aria-label="Studio-Navigation"><button data-tab="workspace" class="alt">🏠 Studio</button><button data-tab="audioArchive" class="alt">🎵 Musik & Geräusche</button><button data-tab="film">🎬 Film</button><button data-tab="figures" class="alt">🐾 Figuren</button><button data-tab="backgrounds" class="alt">🌲 Hintergründe</button><button data-tab="preview" class="alt">▶ Vorschau</button><button data-tab="editor" class="alt">🎞️ Editor</button><button data-tab="cutStudio" class="alt">🎬 Schnittstudio</button><button data-tab="projects" class="alt">📁 Projekte</button></nav>
-<section id="workspace"><div id="rqProjectHome"><div class="rq-home-top"><div><div class="rq-home-brand">RQ-crafted <span>7.5.0</span></div><h2>Meine Projekte</h2></div><button id="rqNewProject" type="button">＋ Neu</button></div><div class="rq-home-actions"><button type="button" data-home-jump="film">Filmstudio</button><button type="button" data-home-jump="figures">Figuren</button><button type="button" data-home-jump="audioArchive">Musik &amp; Ton</button><button type="button" data-home-jump="projects">Backups</button></div><div id="rqHomeDraft" hidden></div><div id="rqProjectGallery" class="rq-project-gallery"></div><p class="rq-home-note">Projekte und Medien bleiben auf diesem Gerät. Sichere Projekte regelmäßig unter Backups.</p></div><div class="workspace-head"><div><span class="eyebrow">DEIN PRODUKTIONSSTUDIO</span><h2>Willkommen im Studio ✨</h2><p class="muted">Von der ersten Idee bis zum fertigen Film. Wähle deinen Arbeitsbereich oder setze dein aktuelles Projekt fort.</p></div><div class="workspace-badge">🎬 PRO</div></div><div class="workspace-grid"><button class="workspace-card" data-jump="figures"><span>🎭</span><strong>Charakterstudio</strong><small>Figuren, Referenzen und Charakterstimmen verwalten</small></button><button class="workspace-card" data-jump="film"><span>🎬</span><strong>Filmstudio</strong><small>Geschichte schreiben und Storyboard aufbauen</small></button><button class="workspace-card" data-jump="editor"><span>🎞️</span><strong>Postproduktion</strong><small>Zeitleiste, Bewegungen, Dialoge und Schnitt</small></button><button class="workspace-card" data-jump="audioArchive"><span>🎵</span><strong>Musik & Geräusche</strong><small>Deine Songs und Soundeffekte unabhängig vom Film speichern</small></button><button class="workspace-card" data-jump="projects"><span>📁</span><strong>Projektverwaltung</strong><small>Filme speichern, öffnen und sichern</small></button></div><div class="workspace-summary"><h3>📊 Projektübersicht</h3><div class="workspace-stats"><div><strong id="wsSceneCount">0</strong><small>Szenen</small></div><div><strong id="wsDuration">0 s</strong><small>Filmlänge</small></div><div><strong id="wsCharCount">4</strong><small>Figuren</small></div><div><strong id="wsProjectCount">0</strong><small>Gespeicherte Projekte</small></div></div><p class="muted" id="wsProjectName">Noch kein Storyboard geladen.</p><button id="wsContinue">▶ Aktuellen Film bearbeiten</button><button class="alt" id="wsPreview">👁️ Filmvorschau</button></div><div class="workspace-note"><strong>🔒 Aktueller Entwicklungsstand</strong><p>Diese Version ist ein lokaler Prototyp. Bilder und Projekte werden in diesem Browser gespeichert, nicht zwischen Geräten synchronisiert. Echte KI-Videoerzeugung, Cloud-Konten und serverseitiger Export sind noch nicht integriert. Erstelle regelmäßig Projekt-Backups.</p></div></section>
+</style><style>.rq-safety-backup{margin:16px 0;padding:16px;border:2px solid #9570d0;border-radius:16px;background:#f7f3fc}.rq-safety-backup button{margin:5px 0!important}.rq-safety-backup small{display:block;line-height:1.5}</style></head><body><main><header><small>✨ PROFESSIONAL WORKSPACE</small><h1>RQ-crafted <span style="font-size:.55em;opacity:.9">STUDIO</span></h1><div>Version 7.6.0 · Schnittstudio</div></header><nav aria-label="Studio-Navigation"><button data-tab="workspace" class="alt">🏠 Studio</button><button data-tab="audioArchive" class="alt">🎵 Musik & Geräusche</button><button data-tab="film">🎬 Film</button><button data-tab="figures" class="alt">🐾 Figuren</button><button data-tab="backgrounds" class="alt">🌲 Hintergründe</button><button data-tab="preview" class="alt">▶ Vorschau</button><button data-tab="editor" class="alt">🎞️ Editor</button><button data-tab="cutStudio" class="alt">🎬 Schnittstudio</button><button data-tab="projects" class="alt">📁 Projekte</button></nav>
+<section id="workspace"><div id="rqProjectHome"><div class="rq-home-top"><div><div class="rq-home-brand">RQ-crafted <span>7.6.0</span></div><h2>Meine Projekte</h2></div><button id="rqNewProject" type="button">＋ Neu</button></div><div class="rq-home-actions"><button type="button" data-home-jump="film">Filmstudio</button><button type="button" data-home-jump="figures">Figuren</button><button type="button" data-home-jump="audioArchive">Musik &amp; Ton</button><button type="button" data-home-jump="projects">Backups</button></div><div id="rqHomeDraft" hidden></div><div id="rqProjectGallery" class="rq-project-gallery"></div><p class="rq-home-note">Projekte und Medien bleiben auf diesem Gerät. Sichere Projekte regelmäßig unter Backups.</p></div><div class="workspace-head"><div><span class="eyebrow">DEIN PRODUKTIONSSTUDIO</span><h2>Willkommen im Studio ✨</h2><p class="muted">Von der ersten Idee bis zum fertigen Film. Wähle deinen Arbeitsbereich oder setze dein aktuelles Projekt fort.</p></div><div class="workspace-badge">🎬 PRO</div></div><div class="workspace-grid"><button class="workspace-card" data-jump="figures"><span>🎭</span><strong>Charakterstudio</strong><small>Figuren, Referenzen und Charakterstimmen verwalten</small></button><button class="workspace-card" data-jump="film"><span>🎬</span><strong>Filmstudio</strong><small>Geschichte schreiben und Storyboard aufbauen</small></button><button class="workspace-card" data-jump="editor"><span>🎞️</span><strong>Postproduktion</strong><small>Zeitleiste, Bewegungen, Dialoge und Schnitt</small></button><button class="workspace-card" data-jump="audioArchive"><span>🎵</span><strong>Musik & Geräusche</strong><small>Deine Songs und Soundeffekte unabhängig vom Film speichern</small></button><button class="workspace-card" data-jump="projects"><span>📁</span><strong>Projektverwaltung</strong><small>Filme speichern, öffnen und sichern</small></button></div><div class="workspace-summary"><h3>📊 Projektübersicht</h3><div class="workspace-stats"><div><strong id="wsSceneCount">0</strong><small>Szenen</small></div><div><strong id="wsDuration">0 s</strong><small>Filmlänge</small></div><div><strong id="wsCharCount">4</strong><small>Figuren</small></div><div><strong id="wsProjectCount">0</strong><small>Gespeicherte Projekte</small></div></div><p class="muted" id="wsProjectName">Noch kein Storyboard geladen.</p><button id="wsContinue">▶ Aktuellen Film bearbeiten</button><button class="alt" id="wsPreview">👁️ Filmvorschau</button></div><div class="workspace-note"><strong>🔒 Aktueller Entwicklungsstand</strong><p>Diese Version ist ein lokaler Prototyp. Bilder und Projekte werden in diesem Browser gespeichert, nicht zwischen Geräten synchronisiert. Echte KI-Videoerzeugung, Cloud-Konten und serverseitiger Export sind noch nicht integriert. Erstelle regelmäßig Projekt-Backups.</p></div></section>
 <section id="film"><h2>Neues Filmprojekt</h2><label for="title">Filmtitel</label><input id="title" value="Filou lernt Schuhe binden"><label for="story">Geschichte</label><textarea id="story">Filou kann seine Schuhe noch nicht binden. Molly zeigt ihm langsam, wie eine Schleife entsteht. Am Ende schafft Filou es selbst und beide freuen sich.</textarea><label for="duration">Filmlänge</label><select id="duration"><option value="30">30 Sekunden</option><option value="60" selected>60 Sekunden</option><option value="120">2 Minuten</option><option value="180">3 Minuten</option></select><label for="filmBg">Standardhintergrund</label><select id="filmBg"></select><label>Figuren auswählen</label><div class="chips" id="choices"></div><button id="make">✨ Storyboard erstellen</button><button id="loadExample" class="alt">🦊 Filou-Lernfilm laden (8 Szenen)</button><label for="importStoryboard">Eigenes Storyboard als JSON importieren</label><input id="importStoryboard" type="file" accept=".json,application/json"><p class="muted">Lade das fertige 60-Sekunden-Storyboard direkt oder importiere weitere Storyboard-JSON-Dateien. Deine bestehenden Figurenbilder bleiben erhalten.</p><button id="save" class="alt">💾 Projekt speichern</button><div id="result" class="hidden"><h2 style="margin-top:20px">Dein Storyboard</h2><div id="scenes"></div><button id="exportText" class="alt">📄 Text herunterladen</button><button id="toPreview">▶ Vorschau ansehen</button></div><p class="muted">Der Storyboardgenerator ist regelbasiert, noch keine externe KI.</p></section>
 <section id="figures" class="hidden"><h2>🐾 Deine Figurenbibliothek</h2><p class="muted">Jede Figur hat jetzt ihre eigenen Upload-Felder direkt in ihrer Figurenkarte. Die Bilder werden verkleinert und nur in diesem Browser gespeichert. Viele Bilder können den lokalen Speicher füllen.</p><div class="cards" id="characterCards"></div><h2 style="margin-top:22px">➕ Neue Figur erstellen / ausgewählte Figur bearbeiten</h2><p class="muted">Für Filou, Molly, Brumml und Merle kannst du die Bilder direkt oben in der jeweiligen Figurenkarte hochladen. Das Formular hier ist für neue Figuren oder für die Bearbeitung einer ausgewählten Figur.</p><input type="hidden" id="charId"><label for="charName">Name</label><input id="charName" placeholder="z. B. Luna"><label for="charDesc">Aussehen und Persönlichkeit</label><textarea id="charDesc" placeholder="z. B. neugieriges lila Einhorn mit blauen Augen"></textarea><label for="charVoice">Stimme</label><select id="charVoice"><option value="hell">Hell und lebhaft</option><option value="sanft">Sanft und freundlich</option><option value="ruhig">Ruhig und gemütlich</option></select><label for="charImage">Hauptreferenzbild vom iPhone auswählen</label><input type="file" id="charImage" accept="image/*"><label for="charExtra">Weitere Referenzbilder (Vorderseite, Seite, Rückseite, Mimik)</label><input type="file" id="charExtra" accept="image/*" multiple><div id="charExtraPreview" class="cards"></div><p class="muted">Tipp: Verwende deine Original-Referenzbilder. Das Foto bleibt lokal; es wird nicht auf GitHub hochgeladen.</p><button id="saveChar">Figur speichern</button><button id="resetChar" class="alt">Eingaben leeren</button><p id="charStatus" class="muted"></p></section>
 <section id="backgrounds" class="hidden">
@@ -640,7 +640,7 @@ function studioPaint(t){
 }
 function studioHalt(){rqPauseMedia();rqStopMusicTracks();stopStudioMusic();studioPlaying=false;cancelAnimationFrame(studioFrame);clearPreviewAudio();const b=document.querySelector('#timelineClockPlay');if(b){b.textContent=b.closest('#cutStudio')?'▶':'▶ Film & Zeitzeiger starten';b.setAttribute('aria-label','Film abspielen')}}
 function studioPlayAudioAt(t){clearPreviewAudio();studioFxAt(t);const pos=studioLocate(t),sc=storyboard[pos.i];if(!sc)return;const entries=Object.entries(characterAudioFiles).filter(([key,file])=>file&&key.startsWith(pos.i+':')).map(([key,file])=>({file,offset:Number(sc.voiceOffsets?.[key.split(':')[1]]||0)}));if(!entries.length&&sceneAudioFiles[pos.i])entries.push({file:sceneAudioFiles[pos.i],offset:0});const token=previewAudioToken;for(const {file,offset} of entries){const audio=new Audio(URL.createObjectURL(file));previewSounds.push(audio);const delay=offset-pos.local;if(delay<0){audio.currentTime=-delay;audio.play().catch(()=>{})}else previewSoundTimers.push(setTimeout(()=>{if(token===previewAudioToken&&studioPlaying)audio.play().catch(()=>{})},delay*1000))}}
-function studioRun(){studioHalt();if(!storyboard.length)return;if(studioSeek>=studioTotal())studioPaint(0);studioPlaying=true;studioStart=performance.now()-studioSeek*1000;const b=document.querySelector('#timelineClockPlay');if(b){b.textContent=b.closest('#cutStudio')?'⏸':'⏸ Pause';b.setAttribute('aria-label','Film pausieren')}startStudioMusic();rqStartMusicTracks(studioSeek);studioPlayAudioAt(studioSeek);let lastScene=studioLocate(studioSeek).i;const tick=now=>{if(!studioPlaying)return;const t=Math.min(studioTotal(),(now-studioStart)/1000);const next=studioLocate(t).i;if(next!==lastScene){studioPlayAudioAt(t);lastScene=next}studioPaint(t);for(const r of rqPlayingTracks){const c=r.clip,at=t-c.start,left=c.duration-at;r.audio.volume=Math.max(0,Math.min(1,c.volume/100*Math.min(1,c.fadeIn?at/c.fadeIn:1,c.fadeOut?left/c.fadeOut:1)))}if(studioMusic){const pos=studioLocate(t),sc=storyboard[pos.i];const hasVoice=Object.keys(characterAudioFiles).some(k=>{if(!k.startsWith(pos.i+':')||!characterAudioFiles[k])return false;const id=k.split(':')[1],start=Number(sc.voiceOffsets?.[id]||0),dur=Number(voiceDurations[k]||3);return pos.local>=start&&pos.local<start+dur});const base=Number($('musicVol').value)/100;studioMusic.volume=base*musicFadeFactor(t,studioTotal())*(hasVoice&&$('duckMusic').checked?Number($('duckLevel').value)/100:1)}if(t>=studioTotal()){studioHalt();return}studioFrame=requestAnimationFrame(tick)};studioFrame=requestAnimationFrame(tick)}
+function studioRun(){studioHalt();if(!storyboard.length)return;if(studioSeek>=studioTotal())studioPaint(0);studioPlaying=true;studioStart=performance.now()-studioSeek*1000;const b=document.querySelector('#timelineClockPlay');if(b){b.textContent=b.closest('#cutStudio')?'⏸':'⏸ Pause';b.setAttribute('aria-label','Film pausieren')}startStudioMusic();rqStartMusicTracks(studioSeek);studioPlayAudioAt(studioSeek);let lastScene=studioLocate(studioSeek).i;const tick=now=>{if(!studioPlaying)return;const t=Math.min(studioTotal(),(now-studioStart)/1000);const next=studioLocate(t).i;if(next!==lastScene){studioPlayAudioAt(t);lastScene=next}studioPaint(t);for(const r of rqPlayingTracks){const c=r.clip,at=t-c.start,left=c.duration-at;r.audio.volume=c.muted?0:Math.max(0,Math.min(1,c.volume/100*Math.min(1,c.fadeIn?at/c.fadeIn:1,c.fadeOut?left/c.fadeOut:1)))}if(studioMusic){const pos=studioLocate(t),sc=storyboard[pos.i];const hasVoice=Object.keys(characterAudioFiles).some(k=>{if(!k.startsWith(pos.i+':')||!characterAudioFiles[k])return false;const id=k.split(':')[1],start=Number(sc.voiceOffsets?.[id]||0),dur=Number(voiceDurations[k]||3);return pos.local>=start&&pos.local<start+dur});const base=Number($('musicVol').value)/100;studioMusic.volume=base*musicFadeFactor(t,studioTotal())*(hasVoice&&$('duckMusic').checked?Number($('duckLevel').value)/100:1)}if(t>=studioTotal()){studioHalt();return}studioFrame=requestAnimationFrame(tick)};studioFrame=requestAnimationFrame(tick)}
 
 function stopTimelineClock(){if(timelineClock!==null){cancelAnimationFrame(timelineClock);timelineClock=null}}
 function renderProTracks(){
@@ -664,7 +664,7 @@ function renderProTracks(){
  const motions=storyboard.flatMap((sc,i)=>(sc.motionCues||[]).map(c=>({i,sc,c}))).map(({i,sc,c})=>block((people.find(p=>p.id===c.character)?.name||c.character)+' · '+c.motion,percent(sc.start+Number(c.at||0)),Math.min(12,Math.max(2,percent(sc.end-sc.start-Number(c.at||0)))),'pro-motion',i)).join('');
  const voices=storyboard.flatMap((sc,i)=>people.filter(p=>characterAudioFiles[i+':'+p.id]).map(p=>({i,sc,p}))).map(({i,sc,p})=>block('🎤 '+p.name,percent(sc.start+Number(sc.voiceOffsets?.[p.id]||0)),Math.max(1,percent(Math.min(Number(voiceDurations[i+':'+p.id]||2),Math.max(0,sc.end-sc.start-Number(sc.voiceOffsets?.[p.id]||0))))),'pro-voice',i,p.id)).join('');
  root.innerHTML=`<div class="scene pro-timeline"><h3>⏱️ Filmvorschau & Mehrspur-Zeitleiste</h3><div id="studioSyncStage" class="stage" style="position:relative;width:100%;aspect-ratio:16/9;min-height:0;margin:10px 0;overflow:hidden"></div><p id="studioSyncInfo" class="muted">Szene 1</p><p class="muted">👆 Tippe oder ziehe auf der Zeitleiste, um sofort das passende Filmbild zu sehen. Tippe auf das Vorschaubild, um die Szene zu bearbeiten.</p><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button type="button" id="timelineClockPlay" style="width:auto">▶ Film & Zeitzeiger starten</button><button type="button" id="timelineClockStop" class="alt" style="width:auto">⏹ Stoppen</button><span id="timelineClockText">0,0 / ${total.toFixed(1)} s</span></div><p class="muted">Ziehe Sprach- und Geräuschclips zum Verschieben. Ziehe den rechten Griff eines Szenenblocks, um seine Dauer zu ändern.</p><div class="lms-zoom-controls"><strong>🔎 Zeitachse vergrößern</strong><button type="button" id="zoomOut" class="alt" aria-label="Herauszoomen">−</button><input type="range" id="zoomRange" min="1" max="8" step="0.1" value="${studioTimelineZoom}" aria-label="Zoomstufe"><button type="button" id="zoomIn" class="alt" aria-label="Hineinzoomen">＋</button><span id="zoomValue">${studioTimelineZoom}×</span><button type="button" id="zoomReset" class="alt">100 %</button></div><p class="muted">Auf Spuren seitlich wischen = scrollen. Oben auf der Sekundenleiste ziehen = Zeitzeiger. Zoom verändert nicht die Filmlänge.</p><div class="pro-scroll"><div class="pro-inner" style="width:${studioTimelineZoom*100}%;min-width:100%"><div class="pro-ruler"><div id="timelinePlayhead" style="position:absolute;left:0%;top:0;bottom:-235px;width:4px;background:#e63972;z-index:9;pointer-events:none"></div>${Array.from({length:Math.min(21,Math.floor(total/5)+1)},(_,i)=>`<span style="left:${percent(i*5)}%">${i*5}s</span>`).join('')}</div>${lane('🎞️ Szenen',scenes)}${lane('🎭 Bewegung',motions)}${lane('🎤 Stimmen',voices)}${lane('🔊 Geräusche',storyboard.map((sc,i)=>sceneFxFiles[i]?block('🔊 '+sceneFxFiles[i].name,percent(sc.start+Number(sc.fxOffset||0)),Math.max(2,percent(2)),'pro-motion pro-fx',i):'').join(''))}${rqTitleRows(total,lane)}${lane('💬 Untertitel',lmsSubtitles.map((x,i)=>`<div class="pro-clip pro-subtitle lms-sub-clip" data-sub-clip="${i}" style="left:${percent(x.start)}%;width:${Math.max(.8,percent(x.duration))}%" title="${esc(x.text)}"><span class="lms-sub-text">${esc(x.text)}</span><span class="lms-sub-grip" data-sub-resize="${i}" aria-label="Untertitel verlängern oder verkürzen">↔</span></div>`).join(''))}${lane('🎼 Weitere Songs',rqMusicTrackHTML(total))}${lane('🎵 Musik',`<div class="pro-music" title="Antippen: Musikwerkzeuge öffnen">${$('musicFile')?.files?.[0]?'🎵 '+esc($('musicFile').files[0].name):'＋ Musikdatei im Audio-Werkzeug auswählen'}</div>`)}</div></div><p class="muted">Gesamtlänge: ${total} Sekunden. Die Breite der Sprachclips entspricht der ermittelten Audiodauer (am Szenenende abgeschnitten). Sprachclips können innerhalb ihrer Szene verschoben werden; die Änderungen bitte im Projekt speichern.</p></div>`;
- if(inCut)rqPrepareCutTimeline(root,total);
+ if(inCut){rqPrepareCutTimeline(root,total);rqBindTitleTimeline(root,total)}
  requestAnimationFrame(()=>rqPaintClipWaveforms(root));
  root.querySelectorAll('[data-fade-open]').forEach(b=>b.addEventListener('click',()=>{
   if(inCut)return;const i=Number(b.dataset.fadeOpen),sc=storyboard[i],duration=sc.end-sc.start;
@@ -867,7 +867,7 @@ for(const clip of rqMusicClips){
  if(maxLength<=0)continue;
  const buffer=decoded.get(clip.file);
  const source=ctxAudio.createBufferSource(),gain=ctxAudio.createGain();source.buffer=buffer;
- const vol=Math.max(0,Math.min(1,Number(clip.volume)/100));
+ const vol=clip.muted?0:Math.max(0,Math.min(1,Number(clip.volume)/100));
  const fadeIn=Math.min(maxLength,Math.max(0,Number(clip.fadeIn)||0));
  const fadeOut=Math.min(maxLength,Math.max(0,Number(clip.fadeOut)||0));
  gain.gain.setValueAtTime(fadeIn?0:vol,tStart+at);
@@ -1097,11 +1097,13 @@ function updateStyle(){
 function currentScene(){return storyboard?.[studioLocate(studioSeek).i]}
 function quickMarkup(mode){
  if(mode==='title')return rqTitleMarkup();
+ if(mode==='audioClip')return rqAudioClipMarkup();
+ if(mode==='bulkSubtitle')return rqBulkCaptionMarkup();
  const sc=currentScene(),idx=studioLocate(studioSeek).i;
  if(!sc)return '<p>Erstelle zuerst eine Szene im Film-Reiter.</p>';
  const len=Math.max(.1,sc.end-sc.start);
  if(mode==='color')return rqColorMarkup(sc,idx);
- if(mode==='scene'&&sc.rqMedia?.kind==='video')return '<h3>▶ '+esc(sc.rqMedia.name)+'</h3>'+rqSceneActionMarkup(sc,idx)+rqMediaFields(sc);
+ if(mode==='scene'&&sc.rqMedia?.kind==='video')return rqSceneVideoMarkup(sc,idx);
  if(mode==='scene')return `<h3>🎞️ Szene ${idx+1} · ${esc(sc.title)}</h3>${rqSceneActionMarkup(sc,idx)}<label>Szenenlänge (Sekunden)<input id="cutSceneDuration" type="number" min="1" max="300" step="0.5" value="${len.toFixed(1)}"></label><button type="button" id="cutApplyDuration">Dauer übernehmen</button><p class="muted">Verändert die Dauer der Szene und verschiebt nachfolgende Szenen. Bei Fotos lässt sich damit die Anzeigedauer ändern.</p>`;
  if(mode==='motion'&&rqColorSupported(sc))return rqCameraMarkup(sc,idx);
  if(mode==='motion')return `<h3>Bewegung · Szene ${idx+1}</h3><div class="rq-motion-fields"><label>Figur<select id="rqMotionPerson">${chosenPeople().map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select></label><label>Start (s)<input id="rqMotionAt" type="number" min="0" max="${len}" step="0.1" value="${studioLocate(studioSeek).local.toFixed(1)}"></label><label>Bewegung<select id="rqMotionKind"><option value="idle">Stehen</option><option value="walk">Laufen</option><option value="hop">Hüpfen</option><option value="wave">Winken</option><option value="zoom">Heranzoomen</option><option value="closeup">Nahaufnahme</option></select></label></div><button type="button" id="rqMotionAdd">＋ Bewegung hinzufügen</button><div class="rq-motion-list">${(sc.motionCues||[]).map((c,j)=>`<div><span>${esc(chosenPeople().find(p=>p.id===c.character)?.name||c.character)} · ${esc(c.motion)} · ${Number(c.at).toFixed(1)} s</span><button type="button" data-rq-motion-del="${j}" aria-label="Bewegung entfernen">✕</button></div>`).join('')}</div>`;
@@ -1112,11 +1114,11 @@ function showTool(mode){
  const panel=$q('cutQuickPanel'),audio=document.querySelector('#cutStudio .cut-audio-import'),subs=document.querySelector('#cutStudio .cut-subtitle-panel');
  if(!panel||!audio||!subs)return;
  audio.hidden=mode!=='audio';subs.hidden=mode!=='subtitle';
- panel.hidden=!['scene','transition','motion','color','title'].includes(mode);
- if(!panel.hidden){panel.innerHTML=quickMarkup(mode);if(mode==="title")rqBindTitleTool();}
- const activeIndex=studioLocate(studioSeek).i,activeScene=storyboard[activeIndex];if(mode==='scene'&&activeScene){rqScenePanelScene=activeScene;rqBindSceneActions(activeScene,activeIndex);rqBindVideoSpeed(activeScene)}if(mode==='transition'&&activeScene)rqBindFadeTool(activeScene,activeIndex,showTool);if(mode==='color'&&activeScene)rqBindColorTool(activeScene);if(mode==='motion'&&activeScene)rqBindCameraTool(activeScene);
+ panel.hidden=!['scene','transition','motion','color','title','audioClip','bulkSubtitle'].includes(mode);
+ if(!panel.hidden){panel.innerHTML=quickMarkup(mode);if(mode==="title")rqBindTitleTool();if(mode==="audioClip")rqBindAudioClip();if(mode==="bulkSubtitle")rqBindBulkCaption();}
+ const activeIndex=studioLocate(studioSeek).i,activeScene=storyboard[activeIndex];if(mode==='scene'&&activeScene){rqScenePanelScene=activeScene;rqBindSceneActions(activeScene,activeIndex);rqBindVideoSpeed(activeScene);rqBindSceneExtras(activeScene,activeIndex)}if(mode==='transition'&&activeScene)rqBindFadeTool(activeScene,activeIndex,showTool);if(mode==='color'&&activeScene)rqBindColorTool(activeScene);if(mode==='motion'&&activeScene)rqBindCameraTool(activeScene);
  $q('cutStudioMount').hidden=false;
- document.querySelectorAll('[data-cut-tool]').forEach(b=>b.classList.toggle('cut-active',(b.dataset.cutTool===mode||mode==='title'&&b.dataset.cutTool==='subtitle')));
+ document.querySelectorAll('[data-cut-tool]').forEach(b=>b.classList.toggle('cut-active',(b.dataset.cutTool===mode||((mode==='title'||mode==='bulkSubtitle')&&b.dataset.cutTool==='subtitle')||(mode==='audioClip'&&b.dataset.cutTool==='audio'))));
  $q('rqVideoApply')?.addEventListener('click',()=>{if(storyboard[activeIndex]===activeScene)rqApplyVideoSettings(activeIndex)});
  $q('cutApplyDuration')?.addEventListener('click',()=>{
   const i=activeIndex;if(storyboard[i]!==activeScene)return;const old=storyboard[i].end-storyboard[i].start;
@@ -1351,14 +1353,14 @@ function rqStartMusicTracks(time){rqStopMusicTracks();const now=Math.max(0,Numbe
  const url=URL.createObjectURL(clip.file),audio=new Audio(url);const offset=Math.max(0,now-start),delay=Math.max(0,start-now);
  const record={audio,url,clip,offset,delay,timer:null};rqPlayingTracks.push(record);
  const play=()=>{if(!studioPlaying||!rqPlayingTracks.includes(record))return;
-  const go=()=>{if(!studioPlaying||!rqPlayingTracks.includes(record))return;try{audio.currentTime=(Number(clip.sourceOffset)||0)+offset}catch{}audio.volume=Math.max(0,Math.min(1,clip.volume/100));audio.play().catch(()=>{});
+  const go=()=>{if(!studioPlaying||!rqPlayingTracks.includes(record))return;try{audio.currentTime=(Number(clip.sourceOffset)||0)+offset}catch{}audio.volume=clip.muted?0:Math.max(0,Math.min(1,clip.volume/100));audio.play().catch(()=>{});
    const left=Math.max(0,(duration-offset)*1000);record.timer=setTimeout(()=>{audio.pause()},left);
   };if(audio.readyState>=1)go();else audio.addEventListener('loadedmetadata',go,{once:true});
  };
  if(delay)record.timer=setTimeout(play,delay*1000);else play();
  }
 }
-function rqMusicTrackHTML(total){return rqMusicClips.map((c,i)=>`<button type="button" class="pro-clip rq-music-clip" data-rq-music="${i}" style="left:${Math.max(0,c.start/Math.max(1,total)*100)}%;width:${Math.max(0,Math.min(total-c.start,c.duration)/Math.max(.1,total)*100)}%" title="${esc(c.file.name)}" aria-label="Musikclip: ${esc(c.file.name)}"><canvas class="rq-clip-wave" aria-hidden="true"></canvas><span class="rq-music-caption">♫ ${esc(c.file.name)}</span><span class="rq-trim-handle rq-trim-left" data-rq-trim="left" title="Linke Schnittkante"></span><span class="rq-trim-handle rq-trim-right" data-rq-trim="right" title="Rechte Schnittkante"></span></button>`).join('')||'<span class="rq-music-empty">＋ Mehrere Songs im Audio-Werkzeug hinzufügen</span>'}
+function rqMusicTrackHTML(total){return rqMusicClips.map((c,i)=>`<button type="button" class="pro-clip rq-music-clip ${c.muted?'rq-muted':''}" data-rq-music="${i}" style="left:${Math.max(0,c.start/Math.max(1,total)*100)}%;width:${Math.max(0,Math.min(total-c.start,c.duration)/Math.max(.1,total)*100)}%" title="${esc(c.file.name)}" aria-label="Musikclip: ${esc(c.file.name)}"><canvas class="rq-clip-wave" aria-hidden="true"></canvas><span class="rq-music-caption">♫ ${esc(c.file.name)}</span><span class="rq-trim-handle rq-trim-left" data-rq-trim="left" title="Linke Schnittkante"></span><span class="rq-trim-handle rq-trim-right" data-rq-trim="right" title="Rechte Schnittkante"></span></button>`).join('')||'<span class="rq-music-empty">＋ Mehrere Songs im Audio-Werkzeug hinzufügen</span>'}
 (function(){
 function init(){const $=id=>document.getElementById(id),picker=$('rqMultiMusic'),list=$('rqMusicList');if(!picker||!list)return;
  function render(){list.innerHTML=rqMusicClips.map((c,i)=>`<div class="rq-music-row"><div><strong>🎵 ${esc(c.file.name)}</strong><button type="button" data-rq-remove="${i}" aria-label="Song entfernen">✕</button></div><div class="rq-music-fields"><label>Start (s)<input type="number" data-rq-field="start" data-rq-index="${i}" min="0" step="0.1" value="${c.start}"></label><label>Länge (s)<input type="number" data-rq-field="duration" data-rq-index="${i}" min="0.1" step="0.1" value="${c.duration}"></label><label>Datei ab (s)<input type="number" data-rq-field="sourceOffset" data-rq-index="${i}" min="0" step="0.1" value="${Number(c.sourceOffset)||0}"></label><label>Lautstärke (%)<input type="number" data-rq-field="volume" data-rq-index="${i}" min="0" max="100" step="1" value="${c.volume}"></label><label>Einblenden (s)<input type="number" data-rq-field="fadeIn" data-rq-index="${i}" min="0" step="0.1" value="${c.fadeIn}"></label><label>Ausblenden (s)<input type="number" data-rq-field="fadeOut" data-rq-index="${i}" min="0" step="0.1" value="${c.fadeOut}"></label></div></div>`).join('')}
@@ -1498,7 +1500,7 @@ async function rqLinkAudioToProject(project){
  project.rqAudioTracks=[];
  for(const c of rqMusicClips.filter(c=>c?.file)){
   const id=await rqSaveAsset(c.file,'songs',c.rqAssetId);c.rqAssetId=id;
-  project.rqAudioTracks.push({id,name:c.file.name,start:c.start,duration:c.duration,sourceOffset:Number(c.sourceOffset)||0,sourceDuration:rqMusicSourceDuration(c),volume:c.volume,fadeIn:c.fadeIn,fadeOut:c.fadeOut});
+  project.rqAudioTracks.push({id,name:c.file.name,start:c.start,duration:c.duration,sourceOffset:Number(c.sourceOffset)||0,sourceDuration:rqMusicSourceDuration(c),volume:c.volume,muted:!!c.muted,fadeIn:c.fadeIn,fadeOut:c.fadeOut});
  }
  project.rqSceneAudio=[];
  for(const [kind,map] of [['fx',sceneFxFiles],['voice',characterAudioFiles],['scene',sceneAudioFiles]]){
@@ -1511,7 +1513,7 @@ async function rqRestoreProjectAudio(project){
  const token=++rqRestoreToken;rqAudioLoading=true;let missing=0,missingVisual=0;const still=()=>token===rqRestoreToken;
  async function get(meta,store){const asset=await rqAudioTx(store,'readonly',os=>os.get(meta.id));if(!asset?.blob)throw Error('Datei fehlt');const file=new File([asset.blob],asset.name||meta.name,{type:asset.type||asset.blob.type});rqFileIds.set(file,{store,id:meta.id});return file}
  try{
-  for(const meta of project.rqAudioTracks||[]){try{const file=await get(meta,'songs');if(!still())return;const end=studioTotal(),duration=Math.min(end,Math.max(.1,Number(meta.duration)||.1));rqMusicClips.push({file,rqAssetId:meta.id,start:Math.max(0,Math.min(end-duration,Number(meta.start)||0)),duration,sourceOffset:Math.max(0,Number(meta.sourceOffset)||0),sourceDuration:Number(meta.sourceDuration)||undefined,volume:Number(meta.volume??50),fadeIn:Number(meta.fadeIn)||0,fadeOut:Number(meta.fadeOut)||0})}catch(e){missing++}}
+  for(const meta of project.rqAudioTracks||[]){try{const file=await get(meta,'songs');if(!still())return;const end=studioTotal(),duration=Math.min(end,Math.max(.1,Number(meta.duration)||.1));rqMusicClips.push({file,rqAssetId:meta.id,start:Math.max(0,Math.min(end-duration,Number(meta.start)||0)),duration,sourceOffset:Math.max(0,Number(meta.sourceOffset)||0),sourceDuration:Number(meta.sourceDuration)||undefined,volume:Number(meta.volume??50),muted:meta.muted===true,fadeIn:Number(meta.fadeIn)||0,fadeOut:Number(meta.fadeOut)||0})}catch(e){missing++}}
   for(const meta of project.rqSceneAudio||[]){try{const file=await get(meta,'effects');if(!still())return;const map=({fx:sceneFxFiles,voice:characterAudioFiles,scene:sceneAudioFiles})[meta.kind];if(map){map[meta.key]=file;if(meta.duration)voiceDurations[meta.key]=meta.duration}}catch(e){missing++}}
   missingVisual=await rqRestoreVisual(project,still);
   if(project.rqMusicSettings&&still()){const settings=project.rqMusicSettings;for(const [id,key] of [['musicVol','volume'],['musicFadeIn','fadeIn'],['musicFadeOut','fadeOut'],['duckLevel','duckLevel']])if(settings[key]!=null)$(id).value=settings[key];if(settings.duck!=null)$('duckMusic').checked=settings.duck;for(const [id,source] of [['cutMusicVolume','musicVol'],['cutMusicFadeIn','musicFadeIn'],['cutMusicFadeOut','musicFadeOut']])if($(id))$(id).value=$(source).value;if($('cutMusicVolumeLabel'))$('cutMusicVolumeLabel').textContent=$('musicVol').value+' %'}
@@ -2019,7 +2021,7 @@ function rqBindCutTimeline(root,total,applyZoom){
  const seekFromX=x=>{const r=ruler.getBoundingClientRect();return rqCutClampTime((x-r.left)/Math.max(1,r.width)*total,total)};
  // A scene body, movement block and empty music lane are time-navigation surfaces.
  // Only dedicated editable clips and their resize/fade controls own a drag.
- const canPan=target=>!target.closest('[data-resize-scene],[data-fade-open],[data-sub-clip],[data-sub-resize],.rq-music-clip,[data-drag-voice],[data-drag-fx],.pro-fx,.pro-voice');
+ const canPan=target=>!target.closest('[data-resize-scene],[data-fade-open],[data-sub-clip],[data-sub-resize],.rq-music-clip,[data-drag-voice],[data-drag-fx],.pro-fx,.pro-voice,.rq-title-clip');
  const begin=(id,x,y,target,source)=>{if(pan||!canPan(target))return false;pan={id,source,x,y,start:studioSeek,top:scroll.scrollTop,width:Math.max(1,ruler.getBoundingClientRect().width),mode:null,ruler:!!target.closest('.pro-ruler'),resume:false};return true};
  const move=(id,x,y,source)=>{if(!pan||pan.id!==id||pan.source!==source)return false;const dx=x-pan.x,dy=y-pan.y;if(!pan.mode&&Math.hypot(dx,dy)>6){pan.mode=pan.ruler||Math.abs(dx)>=Math.abs(dy)?'x':'y';pan.resume=studioPlaying;if(pan.resume)studioHalt();pan.start=studioSeek;}if(pan.mode==='x')studioPaint(rqCutClampTime(pan.start-dx/pan.width*total,total));else if(pan.mode==='y')scroll.scrollTop=pan.top-dy;return !!pan.mode};
  const finish=(id,x,source,cancel)=>{if(!pan||pan.id!==id||pan.source!==source)return false;const p=pan;pan=null;let handled=!!p.mode;if(!cancel&&!p.mode&&p.ruler){p.resume=studioPlaying;if(p.resume)studioHalt();studioPaint(seekFromX(x));handled=true}if(handled)scroll.dataset.rqPanUntil=String(performance.now()+220);if(p.resume&&studioSeek<studioTotal())studioRun();return handled};
@@ -2059,17 +2061,18 @@ function rqOpenCutTool(mode,force=true){
  const cut=$('cutStudio'),drawer=$('cutDrawer');if(!cut||!drawer||cut.classList.contains('hidden'))return;
  if(mode==='timeline'||(!force&&rqCutMode===mode&&!drawer.hidden)){if(rqCutMode==='color')rqColorLeave();if(rqCutMode==='motion')rqCameraLeave();rqCutMode='';drawer.hidden=true;window.rqShowCutTool?.('timeline');cut.querySelectorAll('[data-cut-tool]').forEach(b=>b.classList.toggle('cut-active',b.dataset.cutTool==='timeline'));requestAnimationFrame(()=>studioPaint(studioSeek));return}
  if(!storyboard.length&&mode!=='audio'&&mode!=='fx')return;
- if(rqCutMode==='color'&&mode!=='color')rqColorLeave();if(rqCutMode==='motion'&&mode!=='motion')rqCameraLeave();if(mode==='color'||mode==='motion'||mode==='title')studioHalt();rqCutMode=mode;drawer.hidden=false;window.rqShowCutTool?.(mode==='fx'?'audio':mode);drawer.dataset.mode=mode;drawer.scrollTop=0;
+ if(mode==='scene'&&rqCutMode!=='scene')rqSceneExtraMode='clip';
+ if(rqCutMode==='color'&&mode!=='color')rqColorLeave();if(rqCutMode==='motion'&&mode!=='motion')rqCameraLeave();if(['color','motion','title','scene','audioClip','bulkSubtitle'].includes(mode))studioHalt();rqCutMode=mode;drawer.hidden=false;window.rqShowCutTool?.(mode==='fx'?'audio':mode);drawer.dataset.mode=mode;drawer.scrollTop=0;
  const music=$('rqCutMusicPane'),fx=$('rqCutFxPane');if(music)music.hidden=mode==='fx';if(fx)fx.hidden=mode!=='fx';
  if(mode==='audio')window.rqRefreshInlineLibrary?.();if(mode==='fx'){window.rqRefreshFxScenes?.();$('cutFxSettingsScene').value=String(studioLocate(studioSeek).i);$('cutFxSettingsScene').dispatchEvent(new Event('change'))}if(mode==='subtitle'&&!rqSubtitleEditing)$('subtitleStart').value=String(Math.round(studioSeek*10)/10);
- cut.querySelectorAll('[data-cut-tool]').forEach(b=>b.classList.toggle('cut-active',(b.dataset.cutTool===mode||mode==='title'&&b.dataset.cutTool==='subtitle')));requestAnimationFrame(()=>studioPaint(studioSeek));
+ cut.querySelectorAll('[data-cut-tool]').forEach(b=>b.classList.toggle('cut-active',(b.dataset.cutTool===mode||((mode==='title'||mode==='bulkSubtitle')&&b.dataset.cutTool==='subtitle')||(mode==='audioClip'&&b.dataset.cutTool==='audio'))));requestAnimationFrame(()=>studioPaint(studioSeek));
 }
 (function(){function init(){
  const cut=$('cutStudio'),mount=$('cutStudioMount'),dock=$('cutBottomDock'),drawer=$('cutDrawer'),toolbar=cut.querySelector('.cut-tools');if(!cut||!mount||!dock||!drawer||!toolbar)return;
- const quick=$('cutQuickPanel'),audio=cut.querySelector('.cut-audio-import'),subs=cut.querySelector('.cut-subtitle-panel');drawer.append(quick,audio,subs);dock.append(toolbar);const textTabs=document.createElement("div");textTabs.className="rq-title-switch";textTabs.innerHTML='<button type="button" id="rqSubtitleTitles">Titel</button><button type="button" class="rq-title-on">Untertitel</button>';subs.prepend(textTabs);$("rqSubtitleTitles").onclick=()=>rqOpenCutTool("title");
+ const quick=$('cutQuickPanel'),audio=cut.querySelector('.cut-audio-import'),subs=cut.querySelector('.cut-subtitle-panel');drawer.append(quick,audio,subs);dock.append(toolbar);const textTabs=document.createElement("div");textTabs.className="rq-title-switch";textTabs.innerHTML='<button type="button" id="rqSubtitleTitles">Titel</button><button type="button" class="rq-title-on">Untertitel</button><button type="button" id="rqBulkSub">Text / Datei</button>';subs.prepend(textTabs);$("rqSubtitleTitles").onclick=()=>rqOpenCutTool("title");$("rqBulkSub").onclick=()=>rqOpenCutTool("bulkSubtitle");
  const names={timeline:['⌖','Zeit'],audio:['♫','Musik'],fx:['◉','Geräusche'],subtitle:['T','Text'],scene:['▣','Szene'],motion:['↝','Bewegung'],transition:['◐','Blende'],color:['◑','Farbe']};
  for(const [mode,[symbol,label]] of Object.entries(names)){let b=toolbar.querySelector('[data-cut-tool="'+mode+'"]');if(!b){b=document.createElement('button');b.type='button';b.dataset.cutTool=mode}b.innerHTML='<span aria-hidden="true">'+symbol+'</span>'+label;b.setAttribute('aria-label',label);toolbar.append(b);b.onclick=()=>rqOpenCutTool(mode==='subtitle'?'title':mode,false)}
- cut.querySelector('.cut-header h2').textContent='RQ-crafted · Schnitt 7.5.0';const editor=cut.querySelector('.cut-header button.alt');editor.textContent='Editor';editor.setAttribute('aria-label','Editor öffnen');const history=document.createElement('div');history.className='rq-history';history.innerHTML='<button id="rqUndoAudio" type="button" aria-label="Rückgängig" title="Letzte Schnittänderung rückgängig">↶</button><button id="rqRedoAudio" type="button" aria-label="Wiederholen" title="Schnittänderung wiederholen">↷</button>';editor.before(history);$('rqUndoAudio').onclick=()=>rqHistoryStep(false);$('rqRedoAudio').onclick=()=>rqHistoryStep(true);rqHistoryRefresh();$('cutProjectsToggle').textContent='Projekt ▾';$('cutQuickSave').textContent='Sichern';
+ cut.querySelector('.cut-header h2').textContent='RQ-crafted · Schnitt 7.6.0';const editor=cut.querySelector('.cut-header button.alt');editor.textContent='Editor';editor.setAttribute('aria-label','Editor öffnen');const history=document.createElement('div');history.className='rq-history';history.innerHTML='<button id="rqUndoAudio" type="button" aria-label="Rückgängig" title="Letzte Schnittänderung rückgängig">↶</button><button id="rqRedoAudio" type="button" aria-label="Wiederholen" title="Schnittänderung wiederholen">↷</button>';editor.before(history);$('rqUndoAudio').onclick=()=>rqHistoryStep(false);$('rqRedoAudio').onclick=()=>rqHistoryStep(true);rqHistoryRefresh();$('cutProjectsToggle').textContent='Projekt ▾';$('cutQuickSave').textContent='Sichern';
  // Reuse all original inputs and existing event handlers.
  const music=document.createElement('div');music.id='rqCutMusicPane';const fx=document.createElement('div');fx.id='rqCutFxPane';const library=audio.querySelector('.rq-library');const musicControls=document.createElement('details');musicControls.className='rq-audio-extra';musicControls.innerHTML='<summary>Musikmischung & Hintergrundmusik</summary>';const fxControls=document.createElement('div');fxControls.className='cut-audio-mixer';
  const take=(id,target)=>{const e=$(id);if(!e)return;const block=e.closest('label')||e;target.append(block)};const labelAndInput=(id,target)=>{const e=$(id);if(!e)return;const label=audio.querySelector('label[for="'+id+'"]');if(label)target.append(label);target.append(e)};
@@ -2080,9 +2083,9 @@ function rqOpenCutTool(mode,force=true){
  cut.querySelector('.rq-cut-library-launch').hidden=true;audio.replaceChildren(music,fx);fx.hidden=true;
  $('rqCutImportMusic').onclick=()=>$('rqMultiMusic').click();$('rqCutSavedMusic').onclick=()=>{tab('audioArchive');$('rqArchiveMusicTab').click()};$('rqCutImportFx').onclick=()=>{const i=$('cutFxSettingsScene').value;$('cutFxScene').value=i;$('cutFxUpload').click()};$('rqCutSavedFx').onclick=()=>{tab('audioArchive');$('rqArchiveFxTab').click()};
  const actions=document.createElement('div');actions.id='rqClipActions';actions.hidden=true;actions.innerHTML='<span id="rqClipName" style="min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span><button type="button" id="rqClipSplit">Teilen</button><button type="button" id="rqClipEdit">Bearbeiten</button><button type="button" id="rqClipDelete">Entfernen</button>';dock.insertBefore(actions,drawer);
- const unselect=()=>{rqSelectedMusic=null;actions.hidden=true;mount.querySelectorAll('.cut-selected-clip').forEach(e=>e.classList.remove('cut-selected-clip'))};
- function selectMusic(i){const c=rqMusicClips[i];if(!c){unselect();return}rqSelectedMusic=c;actions.hidden=false;$('rqClipName').textContent=c.file.name+' · '+c.duration.toFixed(1)+' s';mount.querySelectorAll('.rq-music-clip').forEach(e=>e.classList.toggle('cut-selected-clip',Number(e.dataset.rqMusic)===i))}
- $('rqClipEdit').onclick=()=>{const i=rqMusicClips.indexOf(rqSelectedMusic);if(i<0){unselect();return}rqOpenCutTool('audio');requestAnimationFrame(()=>{const row=$('rqMusicList').querySelector('[data-rq-index="'+i+'"]')?.closest('.rq-music-row');if(row)drawer.scrollTop=Math.max(0,row.getBoundingClientRect().top-drawer.getBoundingClientRect().top+drawer.scrollTop)})};
+ const unselect=()=>{rqSelectedMusic=null;actions.hidden=true;if(rqCutMode==='audioClip')rqOpenCutTool('timeline');mount.querySelectorAll('.cut-selected-clip').forEach(e=>e.classList.remove('cut-selected-clip'))};
+ function selectMusic(i){const c=rqMusicClips[i];if(!c){unselect();return}const changed=rqSelectedMusic!==c;rqSelectedMusic=c;if(changed&&rqCutMode==='audioClip')window.rqShowCutTool?.('audioClip');actions.hidden=false;$('rqClipName').textContent=c.file.name+' · '+c.duration.toFixed(1)+' s';mount.querySelectorAll('.rq-music-clip').forEach(e=>e.classList.toggle('cut-selected-clip',Number(e.dataset.rqMusic)===i))}
+ $('rqClipEdit').onclick=()=>{const i=rqMusicClips.indexOf(rqSelectedMusic);if(i<0){unselect();return}rqOpenCutTool('audioClip')};
  $('rqClipDelete').onclick=()=>{const i=rqMusicClips.indexOf(rqSelectedMusic);if(i<0)return;const before=rqHistorySnapshot();rqMusicClips.splice(i,1);rqHistoryMark(before);unselect();document.dispatchEvent(new Event('rq-audio-restored'))};
  $('rqClipSplit').onclick=()=>{const i=rqMusicClips.indexOf(rqSelectedMusic);if(i<0)return;const halves=rqMusicSplit(rqMusicClips[i],studioSeek);if(!halves){alert('Positioniere die Zeitlinie innerhalb des Clips, mindestens 0,1 s vom Rand entfernt.');return}const before=rqHistorySnapshot();rqMusicClips.splice(i,1,...halves);rqHistoryMark(before);document.dispatchEvent(new Event('rq-audio-restored'));selectMusic(i+1)};
  let drag=null,down=null,suppressUntil=0;
@@ -2133,8 +2136,8 @@ function rqGalleryDirty(){
  const p=activeSavedProject,s=snapshot();
  for(const k of ['title','story','duration','background','people','scenes','subtitles','rqTitles'])if(JSON.stringify(s[k])!==JSON.stringify(p[k]??(['subtitles','rqTitles'].includes(k)?[]:null)))return true;
  if(rqAudioLoading||rqImporting)return true;
- const tracks=rqMusicClips.filter(c=>c?.file).map(c=>({id:c.rqAssetId||rqFileIds.get(c.file)?.id,name:c.file.name,start:c.start,duration:c.duration,volume:c.volume,fadeIn:c.fadeIn,fadeOut:c.fadeOut,sourceOffset:Number(c.sourceOffset)||0}));
- const stored=(p.rqAudioTracks||[]).map(c=>({id:c.id,name:c.name,start:c.start,duration:c.duration,volume:c.volume,fadeIn:c.fadeIn,fadeOut:c.fadeOut,sourceOffset:Number(c.sourceOffset)||0}));
+ const tracks=rqMusicClips.filter(c=>c?.file).map(c=>({id:c.rqAssetId||rqFileIds.get(c.file)?.id,name:c.file.name,start:c.start,duration:c.duration,volume:c.volume,muted:!!c.muted,fadeIn:c.fadeIn,fadeOut:c.fadeOut,sourceOffset:Number(c.sourceOffset)||0}));
+ const stored=(p.rqAudioTracks||[]).map(c=>({id:c.id,name:c.name,start:c.start,duration:c.duration,volume:c.volume,muted:!!c.muted,fadeIn:c.fadeIn,fadeOut:c.fadeOut,sourceOffset:Number(c.sourceOffset)||0}));
  if(JSON.stringify(tracks)!==JSON.stringify(stored))return true;
  const saved=p.rqSceneAudio||[];const live=[];for(const [kind,map] of [['fx',sceneFxFiles],['voice',characterAudioFiles],['scene',sceneAudioFiles]])for(const [key,file] of Object.entries(map))if(file)live.push({kind,key,id:rqFileIds.get(file)?.id,name:file.name,duration:voiceDurations[key]||null});
  if(JSON.stringify(live)!==JSON.stringify(saved))return true;
@@ -2181,11 +2184,11 @@ function rqRenderProjectGallery(){
 .cut-selected-clip .rq-music-caption{left:16px;right:16px}
 .rq-trim-left{left:0;border-radius:3px 0 0 3px}.rq-trim-right{right:0;border-radius:0 3px 3px 0}
 #cutStudio #rqClipActions button{padding:5px 7px!important}
-</style><script id="rq670-audio">/* RQ-crafted 7.5.0: non-destructive clip edits. Original audio blobs remain untouched. */
+</style><script id="rq670-audio">/* RQ-crafted 7.6.0: non-destructive clip edits. Original audio blobs remain untouched. */
 function rqRoundAudio(value){return Math.round(value*1000000)/1000000}
 function rqMusicSourceDuration(c){return Math.max(0,Number(c.sourceDuration)||((Number(c.sourceOffset)||0)+c.duration))}
 function rqAudioClamp(n,min,max){return rqRoundAudio(Math.min(Math.max(min,max),Math.max(min,n)))}
-function rqMusicSignature(c){return JSON.stringify([c.start,c.duration,c.sourceOffset||0,c.volume,c.fadeIn,c.fadeOut])}
+function rqMusicSignature(c){return JSON.stringify([c.start,c.duration,c.sourceOffset||0,c.volume,c.fadeIn,c.fadeOut,!!c.muted])}
 function rqMusicField(c,key,value,total){
  const n={...c}, source=rqMusicSourceDuration(c), off=Number(c.sourceOffset)||0, min=Math.min(.1,c.duration);
  if(key==='start')n.start=rqClipStart(value,c.duration,total);
@@ -2288,7 +2291,7 @@ function rqPaintClipWaveforms(root){
 #cutStudio .rq-visual-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}#cutStudio .rq-visual-fields label{min-width:0}
 #cutStudio .rq-scene-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.58;pointer-events:none}#cutStudio .pro-scene:has(.rq-scene-thumb) .lms-scene-caption{position:relative;z-index:2;background:#100e18ba;padding:2px 4px;border-radius:4px}
 .rq-visual-backup-note{font-size:10px!important;color:#a6a6b8!important;margin:14px 0!important;line-height:1.4}
-</style><script id="rq680-media">/* RQ-crafted 7.5.0. Visual media is stored on the device, not uploaded to Pages. */
+</style><script id="rq680-media">/* RQ-crafted 7.6.0. Visual media is stored on the device, not uploaded to Pages. */
 const rqVisualFiles=new Map(),rqVisualURLs=new Map();
 let rqVisualBusy=false,rqVisualImportMode='append';
 function rqVisualDB(){return new Promise((ok,bad)=>{const req=indexedDB.open('rq-crafted-visual-media-v1',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('media'))req.result.createObjectStore('media',{keyPath:'id'})};req.onerror=()=>bad(req.error||Error('Medienspeicher nicht verfügbar'));req.onblocked=()=>bad(Error('Andere RQ-crafted-Tabs bitte schließen'));req.onsuccess=()=>{const db=req.result;db.onversionchange=()=>db.close();ok(db)}})}
@@ -2456,7 +2459,7 @@ function rqSplitClip(index){
  rqCommitSceneOrder(scenes,order,index+1);
 }
 function rqSceneActionMarkup(sc,index){
- return '<div class="rq-scene-actions" aria-label="Clip-Werkzeuge"><button id="rqScenePrevious" type="button" aria-label="Clip nach links verschieben" '+(index===0?'disabled':'')+'>← <span>Vor</span></button><button id="rqSceneNext" type="button" aria-label="Clip nach rechts verschieben" '+(index===storyboard.length-1?'disabled':'')+'>→ <span>Nach</span></button><button id="rqSceneDuplicate" type="button" aria-label="Clip duplizieren">⧉ <span>Kopie</span></button>'+(sc.rqMedia?'<button id="rqSceneSplit" type="button" aria-label="Clip am Zeitzeiger teilen">✂ <span>Teilen</span></button>':'')+'</div>';
+ return '<div class="rq-scene-actions" aria-label="Clip-Werkzeuge"><button id="rqScenePrevious" type="button" aria-label="Clip nach links verschieben" '+(index===0?'disabled':'')+'>← <span>Vor</span></button><button id="rqSceneNext" type="button" aria-label="Clip nach rechts verschieben" '+(index===storyboard.length-1?'disabled':'')+'>→ <span>Nach</span></button><button id="rqSceneDuplicate" type="button" aria-label="Clip duplizieren">⧉ <span>Kopie</span></button>'+(sc.rqMedia?'<button id="rqSceneSplit" type="button" aria-label="Clip am Zeitzeiger teilen">✂ <span>Teilen</span></button>':'')+'<button id="rqSceneDelete" type="button" aria-label="Clip entfernen" '+(storyboard.length<=1?'disabled':'')+'>× <span>Entf.</span></button></div>';
 }
 function rqBindSceneActions(sc,index){
  const valid=()=>storyboard[index]===sc&&!rqAudioLoading&&!rqImporting&&!projectSaving&&!rendering;
@@ -2515,7 +2518,7 @@ function rqFullValidateData(d){
    if(s.motionCues!==undefined&&(!Array.isArray(s.motionCues)||!s.motionCues.every(c=>rqFullObject(c)&&rqFullId(c.character))))throw Error('Ungültige Bewegungszuordnung');
   }
   for(const s of p.subtitles||[])if(!rqFullObject(s)||typeof s.text!=='string'||!Number.isFinite(s.start)||!Number.isFinite(s.duration)||s.start<0||s.duration<=0)throw Error('Ungültiger Untertitel');
-  for(const a of p.rqAudioTracks||[])if(!rqFullObject(a)||!rqFullId(a.id)||!Number.isFinite(a.start)||!Number.isFinite(a.duration)||a.start<0||a.duration<=0)throw Error('Ungültige Musikspur');
+  for(const a of p.rqAudioTracks||[])if(!rqFullObject(a)||!rqFullId(a.id)||!Number.isFinite(a.start)||!Number.isFinite(a.duration)||a.start<0||a.duration<=0||(a.muted!==undefined&&typeof a.muted!=='boolean'))throw Error('Ungültige Musikspur');
   for(const a of p.rqSceneAudio||[])if(!rqFullObject(a)||!rqFullId(a.id)||!['fx','voice','scene'].includes(a.kind)||typeof a.key!=='string'||!/^\d+(?::[\p{L}\p{N}_. -]+)?$/u.test(a.key))throw Error('Ungültige Szenen-Audiospur');
  }
  return rqFullRefs(d)
@@ -3156,7 +3159,7 @@ function rqBindFadeTool(sc,index,showTool){
 function rqClipToolFollow(sc){
  if($('cutStudio').classList.contains('hidden')||$('cutDrawer').hidden)return;
  if(rqCutMode==='transition'&&rqFadePanelScene!==sc)window.rqShowCutTool?.('transition');
- if(rqCutMode==='scene'&&rqScenePanelScene!==sc)window.rqShowCutTool?.('scene');
+ if(rqCutMode==='scene'&&rqScenePanelScene!==sc){rqSceneExtraMode='clip';window.rqShowCutTool?.('scene')}if(rqCutMode==='scene'&&$('rqFreezeAt'))$('rqFreezeAt').value=Math.max(0,studioSeek-sc.start).toFixed(2)+' s';
 }
 
 function rqMediaSpeedMarkup(m,s){
@@ -3354,7 +3357,7 @@ function rqTitleBindDrag(canvas){
 }
 function rqTitleRows(total,lane){
  const rows=[];for(const l of rqTitles.filter(l=>l.start<total).sort((a,b)=>a.start-b.start)){let row=rows.find(r=>r.end<=l.start);if(!row){row={end:0,items:[]};rows.push(row)}row.end=l.start+l.duration;row.items.push(l)}
- return rows.map((r,i)=>lane('Titel '+(i+1),r.items.map(l=>'<button type="button" class="pro-clip rq-title-clip" data-rq-title="'+esc(l.id)+'" style="left:'+l.start/total*100+'%;width:'+Math.min(l.duration,total-l.start)/total*100+'%" title="'+esc(l.text)+'">'+esc(l.text)+'</button>').join(''))).join('');
+ return rows.map((r,i)=>lane('Titel '+(i+1),r.items.map(l=>'<button type="button" class="pro-clip rq-title-clip" data-rq-title="'+esc(l.id)+'" style="left:'+l.start/total*100+'%;width:'+Math.min(l.duration,total-l.start)/total*100+'%" title="'+esc(l.text)+'"><span class="rq-title-clip-label">'+esc(l.text)+'</span><span class="rq-trim-handle rq-trim-left" data-rq-title-trim="left" aria-hidden="true"></span><span class="rq-trim-handle rq-trim-right" data-rq-title-trim="right" aria-hidden="true"></span></button>').join(''))).join('');
 }
 function rqTitleRefresh(rebuild=false){
  if(rebuild){const seek=studioSeek;renderProTracks();if(!$('cutStudio').classList.contains('hidden'))$('cutStudioMount').appendChild($('proTracks'));studioPaint(seek)}
@@ -3363,7 +3366,7 @@ function rqTitleRefresh(rebuild=false){
 let rqTitlePanelTab='text';
 function rqTitleMarkup(){
  let l=rqTitleCurrent();if(!l&&rqTitles.length){rqTitleSelected=rqTitles.at(-1).id;l=rqTitleCurrent()}
- const tabs='<div class="rq-title-switch"><button type="button" class="rq-title-on" id="rqTitleOpen">Titel</button><button type="button" id="rqTitleSubs">Untertitel</button></div>';
+ const tabs='<div class="rq-title-switch"><button type="button" class="rq-title-on" id="rqTitleOpen">Titel</button><button type="button" id="rqTitleSubs">Untertitel</button><button type="button" id="rqTitleBulk">Text / Datei</button></div>';
  const selector='<div class="rq-title-row"><select id="rqTitleSelect" aria-label="Textebene">'+(rqTitles.length?rqTitles.map(x=>'<option value="'+esc(x.id)+'" '+(l?.id===x.id?'selected':'')+'>'+esc(x.text.slice(0,35))+' · '+x.start.toFixed(1)+'s</option>').join(''):'<option>Keine Titel</option>')+'</select><button id="rqTitleAdd" type="button">＋ Titel</button>'+(l?'<button id="rqTitleDelete" type="button" aria-label="Titel löschen">−</button>':'')+'</div>';
  if(!l)return tabs+selector+'<small>Positioniere den Zeitzeiger und füge einen Titel hinzu.</small>';
  const subtabs='<div class="rq-title-switch">'+[['text','Text & Zeit'],['position','Position'],['style','Stil & Animation']].map(([k,label])=>'<button type="button" data-rq-title-tab="'+k+'" class="'+(rqTitlePanelTab===k?'rq-title-on':'')+'">'+label+'</button>').join('')+'</div>';
@@ -3384,7 +3387,7 @@ function rqTitleSelect(id,seek=true){
 }
 function rqBindTitleTool(){
  const redraw=()=>{window.rqShowCutTool?.('title');rqTitleRefresh()};
- $('rqTitleSubs').onclick=()=>rqOpenCutTool('subtitle');
+ $('rqTitleSubs').onclick=()=>rqOpenCutTool('subtitle');$('rqTitleBulk').onclick=()=>rqOpenCutTool('bulkSubtitle');
  $('rqTitleAdd').onclick=()=>{
   if(rqHistoryBusy()||rqTitles.length>=64||studioTotal()<.05)return;
   const before=rqHistorySnapshot(),start=Math.min(studioSeek,Math.max(0,studioTotal()-.05)),id='title-'+crypto.randomUUID();
@@ -3404,5 +3407,229 @@ function rqBindTitleTool(){
  for(const slider of $('cutQuickPanel').querySelectorAll('[data-rq-title-slider]')){const k=slider.dataset.rqTitleSlider;slider.oninput=()=>{const value=Number(slider.value),preview={...l,[k]:value};const old=l[k];l[k]=value;rqTitleRefresh();l[k]=old;$('rqTitleOut-'+k).value=value};slider.onchange=()=>edit(k,Number(slider.value));slider.onpointercancel=()=>{rqTitleSync();rqTitleRefresh()}}
  for(const [id,k] of [['rqTitleBold','bold'],['rqTitleShadow','shadow']])if($(id))$(id).onclick=()=>edit(k,!l[k]);
  rqTitleSync();
+}
+</script><style id="rq760-css">
+#cutStudio .rq-scene-actions{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+#cutStudio .rq-scene-actions button{width:100%!important;padding:6px 3px!important;white-space:nowrap;min-width:0}
+#cutStudio .rq-scene-actions:has(button:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}
+#cutStudio .rq-range-rate{display:flex;align-items:center;gap:8px}#cutStudio .rq-range-rate label{flex:1}
+#cutStudio .rq-title-clip{touch-action:none!important;padding-inline:12px!important}#cutStudio .rq-title-clip-label{overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+#cutStudio .rq-title-clip .rq-trim-handle{display:block!important;background:#d6c3ef;color:#50346b;width:12px}#cutStudio .rq-title-clip .rq-trim-handle:after{background:#694394}
+#cutStudio .rq-muted{opacity:.55!important}#cutStudio .rq-muted .rq-music-caption::before{content:"Stumm · "}
+#cutStudio #cutDrawer[data-mode=audioClip]:not([hidden]),#cutStudio #cutDrawer[data-mode=bulkSubtitle]:not([hidden]){max-height:min(42dvh,355px)!important}
+#cutStudio #rqCaptionText{min-height:60px!important;resize:none}
+#cutStudio #rqCaptionInput[hidden]{display:none!important}
+#cutStudio #rqQuickAudioLeft,#cutStudio #rqQuickAudioRight{font-size:10px!important}
+</style><script>/* Range speed changes and frame freezes are non-destructive scene edits. */
+let rqSceneExtraMode='clip';
+function rqRangePlan(sc,from,to,rate){
+ if(sc?.rqMedia?.kind!=='video'||![from,to,rate].every(Number.isFinite)||rate<.25||rate>2)return null;
+ const len=rqRoundVisual(sc.end-sc.start),a=rqRoundVisual(from),b=rqRoundVisual(to);
+ if(a<0||b>len+.000001||b-a<.1-.000001||(a>0&&a<.1)||(b<len-.000001&&len-b<.1))return null;
+ const newLength=rqRoundVisual((b-a)*rqMediaRate(sc.rqMedia)/rate);if(newLength<.1-.000001)return null;
+ let middle=structuredClone(sc),before=null,after=null;
+ if(a>0){const split=rqSplitVisualScene(sc,sc.start+a);if(!split)return null;[before,middle]=split}
+ if(b<len-.000001){const split=rqSplitVisualScene(middle,sc.start+b);if(!split)return null;[middle,after]=split}
+ middle.rqMedia.rate=rate;middle.end=rqRoundVisual(middle.start+newLength);
+ middle.visualFadeIn=Math.min(newLength,Number(middle.visualFadeIn)||0);middle.visualFadeOut=Math.min(newLength,Number(middle.visualFadeOut)||0);
+ return {parts:[before,middle,after].filter(Boolean),selected:before?1:0,length:newLength};
+}
+function rqApplyRangeSpeed(sc,index){
+ if(storyboard[index]!==sc||rqHistoryBusy())return;
+ if(rqSceneHasAudio(index)){alert('Bitte wähle einen Videoclip ohne separat zugeordnete Szenentöne.');return}
+ const vals=['rqRangeFrom','rqRangeTo','rqRangeRate'].map(id=>$(id).value.trim()===''?NaN:Number($(id).value)),plan=rqRangePlan(sc,...vals);
+ if(!plan){alert('Bitte einen gültigen Bereich wählen. Jeder Teilclip muss mindestens 0,1 s lang bleiben.');return}
+ const scenes=storyboard.slice(),order=scenes.map((_,i)=>i);
+ scenes.splice(index,1,...plan.parts);order.splice(index,1,...plan.parts.map(()=>index));
+ rqSceneExtraMode='clip';rqCommitSceneOrder(scenes,order,index+plan.selected);
+}
+function rqExtraTabs(sc){
+ return sc.rqMedia?.kind==='video'?'<div class="rq-title-switch">'+[['clip','Clip'],['range','Teiltempo'],['freeze','Standbild']].map(([key,label])=>'<button type="button" class="'+(rqSceneExtraMode===key?'rq-title-on':'')+'" data-rq-scene-extra="'+key+'">'+label+'</button>').join('')+'</div>':'';
+}
+function rqRangeMarkup(sc){
+ const len=rqRoundVisual(sc.end-sc.start),start=Math.min(Math.max(0,studioSeek-sc.start),Math.max(0,len-.1)),from=start<.1?0:Math.round(start*1000)/1000,end=Math.min(len,from+1),to=len-end<.1?len:Math.round(end*1000)/1000;
+ return '<div class="rq-title-grid"><label>Von im Clip (s)<input id="rqRangeFrom" type="number" step=".05" min="0" max="'+len+'" inputmode="decimal" value="'+from+'"></label><label>Bis im Clip (s)<input id="rqRangeTo" type="number" step=".05" min="0" max="'+len+'" inputmode="decimal" value="'+to+'"></label></div><div class="rq-range-rate"><label>Tempo<select id="rqRangeRate">'+[.25,.5,.75,1,1.25,1.5,2].map(n=>'<option value="'+n+'" '+(n===.5?'selected':'')+'>'+n+'×</option>').join('')+'</select></label><small id="rqRangeResult"></small></div><button id="rqRangeApply" type="button">Abschnitt separat anwenden</button><small>Teilt den gewählten Bereich. Filmzeit ändert sich, Musik und Text bleiben an ihren bisherigen Zeiten.</small>';
+}
+function rqFreezeMarkup(sc){
+ return '<div class="rq-title-grid"><label>Standbildlänge (s)<input id="rqFreezeDuration" type="number" inputmode="decimal" min="1" max="30" step=".5" value="2"></label><label>Bild bei<input id="rqFreezeAt" readonly value="'+Math.max(0,studioSeek-sc.start).toFixed(2)+' s"></label></div><button type="button" id="rqFreezeApply">Standbild am Zeitzeiger einfügen</button><small id="rqFreezeStatus">Friert das Bild inklusive Kamera/Farbe ein; Originalvideo bleibt erhalten. Musik und Text bleiben an ihrer Zeit.</small>';
+}
+function rqSceneVideoMarkup(sc,index){return '<h3>▶ '+esc(sc.rqMedia.name)+'</h3>'+rqExtraTabs(sc)+(rqSceneExtraMode==='range'?rqRangeMarkup(sc):rqSceneExtraMode==='freeze'?rqFreezeMarkup(sc):rqSceneActionMarkup(sc,index)+rqMediaFields(sc))}
+async function rqCaptureFreeze(sc,local){
+ const url=rqVisualURL(sc.rqMedia.id);if(!url)throw Error('Originalvideo fehlt auf diesem Gerät');
+ const el=document.createElement('video');el.className='rq-export-media';el.muted=true;el.playsInline=true;el.preload='auto';document.body.append(el);
+ try{
+  const loaded=rqWaitMedia(el,'loadeddata');el.src=url;await loaded;const t=rqVideoTime(sc,local);
+  if(Math.abs(el.currentTime-t)>.008){const seek=rqWaitMedia(el,'seeked');el.currentTime=t;await seek}
+  const canvas=document.createElement('canvas');canvas.width=960;canvas.height=540;const ctx=canvas.getContext('2d');ctx.fillStyle='#000';ctx.fillRect(0,0,960,540);rqDrawCameraFrame(ctx,el,sc,local);
+  const blob=await new Promise((ok,bad)=>canvas.toBlob(b=>b?ok(b):bad(Error('Bild konnte nicht erstellt werden')),'image/jpeg',.94));
+  return {file:new File([blob],'Standbild - '+sc.title+'.jpg',{type:'image/jpeg'}),poster:(()=>{const p=document.createElement('canvas');p.width=240;p.height=135;p.getContext('2d').drawImage(canvas,0,0,240,135);return p.toDataURL('image/jpeg',.65)})()};
+ }finally{el.pause();el.removeAttribute('src');el.load();el.remove()}
+}
+function rqFreezePlan(sc,local,length,media){
+ const len=rqRoundVisual(sc.end-sc.start),p=rqRoundVisual(local);
+ if(!Number.isFinite(length)||length<1||length>30||p<0||p>len)return null;
+ let a=null,b=null;
+ // Tiny residual clips are avoided by requiring a valid cut or a true boundary.
+ if(p<=.001)b=structuredClone(sc);else if(len-p<=.001)a=structuredClone(sc);else{
+  const halves=rqSplitVisualScene(sc,sc.start+p);if(!halves)return null;[a,b]=halves;
+ }
+ const frozen={start:0,end:length,title:'Standbild · '+sc.title,animation:'',voice:'',background:sc.background,motion:'idle',actorScale:100,rqMedia:media};
+ if(!a&&b){if(b.rqJoin){frozen.rqJoin=b.rqJoin;delete b.rqJoin}frozen.visualFadeIn=Math.min(length,Number(b.visualFadeIn)||0);if(b.visualFadeInStyle)frozen.visualFadeInStyle=b.visualFadeInStyle;b.visualFadeIn=0}
+ if(!b&&a){frozen.visualFadeOut=Math.min(length,Number(a.visualFadeOut)||0);if(a.visualFadeOutStyle)frozen.visualFadeOutStyle=a.visualFadeOutStyle;a.visualFadeOut=0}
+ return {parts:[a,frozen,b].filter(Boolean),selected:a?1:0};
+}
+async function rqInsertFreeze(sc,index,length){
+ if(rqHistoryBusy()||rqVisualBusy||storyboard[index]!==sc)return false;
+ if(rqSceneHasAudio(index)){alert('Standbilder sind bei Videos ohne separat zugeordnete Szenentöne verfügbar.');return false}
+ const local=Math.max(0,Math.min(sc.end-sc.start,studioSeek-sc.start)),plan=rqFreezePlan(sc,local,length,{});
+ if(!plan){alert('Wähle 1–30 s Standbildlänge und eine Schnittstelle mit mindestens 0,1 s Abstand zum Cliprand oder direkt am Rand.');return false}
+ studioHalt();stop();rqVisualBusy=true;rqImporting++;rqHistoryRefresh();const token=rqRestoreToken;let media,file;
+ try{
+  if($('rqFreezeApply'))$('rqFreezeApply').disabled=true;if($('rqFreezeStatus'))$('rqFreezeStatus').textContent='Bild wird erstellt …';
+  const captured=await rqCaptureFreeze(sc,local);file=captured.file;media={id:'media-'+crypto.randomUUID(),kind:'image',name:file.name,poster:captured.poster};
+  if(token!==rqRestoreToken||storyboard[index]!==sc)return false;
+  await rqVisualTx('readwrite',os=>os.put({id:media.id,blob:file,name:file.name,type:file.type}));if(token!==rqRestoreToken||storyboard[index]!==sc)return false;
+  rqVisualFiles.set(media.id,file);
+ }catch(e){alert('Standbild nicht erstellt: '+e.message);return false}
+ finally{rqVisualBusy=false;rqImporting--;rqHistoryRefresh();if($('rqFreezeApply'))$('rqFreezeApply').disabled=false;if($('rqFreezeStatus'))$('rqFreezeStatus').textContent='Standbild am Zeitzeiger einfügen.'}
+ plan.parts[plan.selected].rqMedia=media;const scenes=storyboard.slice(),order=scenes.map((_,i)=>i);
+ scenes.splice(index,1,...plan.parts);order.splice(index,1,...plan.parts.map((_,i)=>i===plan.selected?-1:index));rqSceneExtraMode='clip';
+ return rqCommitSceneOrder(scenes,order,index+plan.selected);
+}
+function rqDeleteScene(sc,index){
+ if(rqHistoryBusy()||storyboard[index]!==sc||storyboard.length<=1)return;
+ if(!confirm('Diesen Clip aus dem Film entfernen? Du kannst den Schritt rückgängig machen.'))return;
+ const scenes=storyboard.slice(),order=scenes.map((_,i)=>i);scenes.splice(index,1);order.splice(index,1);rqSceneExtraMode='clip';rqCommitSceneOrder(scenes,order,Math.min(index,scenes.length-1));
+}
+function rqBindSceneExtras(sc,index){
+ for(const b of $('cutQuickPanel').querySelectorAll('[data-rq-scene-extra]'))b.onclick=()=>{studioHalt();rqSceneExtraMode=b.dataset.rqSceneExtra;window.rqShowCutTool?.('scene')};
+ $('rqSceneDelete')?.addEventListener('click',()=>rqDeleteScene(sc,index));
+ if($('rqRangeApply')){
+  const update=()=>{const values=['rqRangeFrom','rqRangeTo','rqRangeRate'].map(id=>$(id).value.trim()===''?NaN:Number($(id).value)),p=rqRangePlan(sc,...values);$('rqRangeApply').disabled=!p;$('rqRangeResult').textContent=p?'Abschnitt: '+p.length.toFixed(2).replace('.',',')+' s':'Bereich überprüfen'};
+  ['rqRangeFrom','rqRangeTo','rqRangeRate'].forEach(id=>$(id).oninput=update);$('rqRangeApply').onclick=()=>rqApplyRangeSpeed(sc,index);update();
+ }
+ if($('rqFreezeApply'))$('rqFreezeApply').onclick=()=>rqInsertFreeze(sc,index,Number($('rqFreezeDuration').value));
+}
+</script><script>/* Quick controls operate on the selected timeline audio clip, not its source file. */
+function rqAudioClipMarkup(){
+ const c=rqSelectedMusic;if(!c||!rqMusicClips.includes(c))return '<small>Tippe einen Musikclip in der Zeitleiste an.</small>';
+ const num=(key,label,v,min,max,step=.05)=>'<label>'+label+'<input type="number" inputmode="decimal" data-rq-quick-audio="'+key+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+rqRoundAudio(v)+'"></label>';
+ return '<h3>♫ '+esc(c.file.name)+'</h3><div class="rq-title-switch"><button type="button" id="rqQuickAudioMute" aria-pressed="'+!!c.muted+'">'+(c.muted?'Ton an':'Stumm')+'</button><button type="button" id="rqQuickAudioCopy">Kopie</button><button type="button" id="rqQuickAudioAlign">Zum Zeiger</button></div><div class="rq-title-grid">'+num('start','Filmstart (s)',c.start,0,studioTotal())+num('duration','Länge (s)',c.duration,.1,studioTotal())+num('sourceOffset','Datei ab (s)',Number(c.sourceOffset)||0,0,rqMusicSourceDuration(c))+num('volume','Lautstärke (%)',c.volume,0,100,1)+num('fadeIn','Einblenden (s)',c.fadeIn||0,0,c.duration)+num('fadeOut','Ausblenden (s)',c.fadeOut||0,0,c.duration)+'</div><div class="rq-title-switch"><button type="button" id="rqQuickAudioLeft">Anfang bis Zeiger kürzen</button><button type="button" id="rqQuickAudioRight">Ende am Zeiger kürzen</button></div>';
+}
+function rqQuickAudioRefresh(){document.dispatchEvent(new Event('rq-audio-restored'));window.rqShowCutTool?.('audioClip')}
+function rqApplyQuickAudio(c,value){
+ if(rqHistoryBusy()||!rqMusicClips.includes(c))return false;
+ const before=rqHistorySnapshot();studioHalt();Object.assign(c,value);rqHistoryMark(before);rqQuickAudioRefresh();return true;
+}
+function rqQuickAudioTrim(c,side,at){
+ const first=rqRoundAudio(at-c.start),second=rqRoundAudio(c.duration-first);if(first<.1||second<.1)return null;
+ const n={...c};if(side==='left'){n.start=rqRoundAudio(at);n.duration=second;n.sourceOffset=rqRoundAudio((Number(c.sourceOffset)||0)+first)}else n.duration=first;
+ n.fadeIn=Math.min(n.duration,n.fadeIn||0);n.fadeOut=Math.min(n.duration,n.fadeOut||0);return n;
+}
+function rqBindAudioClip(){
+ const c=rqSelectedMusic;if(!c||!rqMusicClips.includes(c))return;
+ for(const el of $('cutQuickPanel').querySelectorAll('[data-rq-quick-audio]'))el.onchange=()=>{
+  const value=el.value.trim()===''?NaN:Number(el.value);if(!Number.isFinite(value)){el.value=c[el.dataset.rqQuickAudio]||0;return}
+  rqApplyQuickAudio(c,rqMusicField(c,el.dataset.rqQuickAudio,value,studioTotal()));
+ };
+ $('rqQuickAudioMute').onclick=()=>rqApplyQuickAudio(c,{muted:!c.muted});
+ $('rqQuickAudioAlign').onclick=()=>rqApplyQuickAudio(c,rqMusicField(c,'start',studioSeek,studioTotal()));
+ const trim=side=>{const n=rqQuickAudioTrim(c,side,studioSeek);if(!n){alert('Zeitzeiger innerhalb des Audioclips positionieren, mit mindestens 0,1 s Abstand zum Rand.');return}rqApplyQuickAudio(c,n)};
+ $('rqQuickAudioLeft').onclick=()=>trim('left');$('rqQuickAudioRight').onclick=()=>trim('right');
+ $('rqQuickAudioCopy').onclick=()=>{if(rqHistoryBusy())return;const before=rqHistorySnapshot();studioHalt();const copy={...c,start:rqClipStart(c.start+c.duration,c.duration,studioTotal())};rqMusicClips.push(copy);rqSelectedMusic=copy;rqHistoryMark(before);rqQuickAudioRefresh()};
+}
+</script><script>/* Bulk captions work entirely offline. Timing from text is an estimate, not speech recognition. */
+function rqCaptionTime(value){
+ const m=/^(?:(\d{1,3}):)?([0-5]?\d):([0-5]\d)[.,](\d{3})$/.exec(value.trim());
+ if(!m)return NaN;return Number(m[1]||0)*3600+Number(m[2])*60+Number(m[3])+Number(m[4])/1000;
+}
+function rqCaptionParse(input){
+ const text=String(input).replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trim(),blocks=text.split(/\n[ \t]*\n/),items=[];
+ if(text.length>1000000||!text)throw Error('Datei ist leer oder zu groß.');
+ for(const block of blocks){
+  const lines=block.split('\n'),index=lines.findIndex(l=>l.includes('-->'));
+  if(index<0){if(/^(WEBVTT|NOTE|STYLE|REGION)(?:\s|$)/.test(lines[0]))continue;throw Error('Eine Zeitangabe fehlt.')}
+  const m=/^\s*(\S+)\s+-->\s+(\S+)(?:\s.*)?$/.exec(lines[index]);
+  if(!m)throw Error('Ungültige Zeitangabe.');
+  const start=rqCaptionTime(m[1]),end=rqCaptionTime(m[2]),caption=lines.slice(index+1).join('\n').replace(/<\/?(?:i|b|u|c(?:\.[^>]*)?|v(?:\s[^>]*)?|lang(?:\s[^>]*)?|ruby|rt)>/gi,'').trim();
+  if(!Number.isFinite(start)||!Number.isFinite(end)||start<0||end<=start||!caption||caption.length>500)throw Error('Ungültiger Untertitel oder zu langer Text.');
+  items.push({start:rqRoundAudio(start),duration:rqRoundAudio(end-start),text:caption});if(items.length>1000)throw Error('Maximal 1000 Untertitel pro Import.');
+ }
+ if(!items.length)throw Error('Keine Untertitel gefunden.');
+ return items.sort((a,b)=>a.start-b.start);
+}
+function rqCaptionSplitText(s){
+ const output=[];for(const line of String(s).replace(/\r\n?/g,'\n').split('\n').map(x=>x.trim()).filter(Boolean)){
+  if(line.length<=84){output.push(line);continue}
+  let current='';for(const word of line.split(/\s+/)){if(current&&current.length+word.length+1>84){output.push(current);current=''}if(word.length>84){if(current){output.push(current);current=''}for(let i=0;i<word.length;i+=84)output.push(word.slice(i,i+84))}else current+=(current?' ':'')+word}if(current)output.push(current);
+ }return output;
+}
+function rqCaptionDistribute(s,start,end){
+ const lines=rqCaptionSplitText(s),span=end-start;if(!lines.length||lines.length>1000||![start,end].every(Number.isFinite)||start<0||span<lines.length*.25)throw Error('Bitte Text und einen ausreichend langen Zeitraum wählen (mindestens 0,25 s pro Zeile).');
+ const weights=lines.map(l=>Math.max(1,l.split(/\s+/).length)),sum=weights.reduce((a,b)=>a+b,0),extra=span-lines.length*.25;let at=start;
+ return lines.map((text,i)=>{const a=rqRoundAudio(at),b=i===lines.length-1?rqRoundAudio(end):rqRoundAudio(at+.25+extra*weights[i]/sum);at=b;return {text,start:a,duration:rqRoundAudio(b-a)}});
+}
+function rqCaptionMerge(items,mode,total,existing=lmsSubtitles){
+ const next=(mode==='replace'?items:[...existing,...items]).slice().sort((a,b)=>a.start-b.start);
+ if(next.length>1000)throw Error('Maximal 1000 Untertitel pro Film.');
+ for(let i=0;i<next.length;i++){
+  const c=next[i];if(c.start<0||c.duration<=0||c.start+c.duration>total+.000001)throw Error('Mindestens ein Untertitel liegt außerhalb der Filmlänge ('+total.toFixed(2)+' s).');
+  if(i&&next[i-1].start+next[i-1].duration>c.start+.000001)throw Error('Untertitel überlappen sich. Bitte Zeiten korrigieren oder vorhandene Untertitel ersetzen.');
+ }
+ return next;
+}
+function rqCaptionCommit(items,mode){
+ if(rqHistoryBusy()||!storyboard.length)return false;
+ try{const next=rqCaptionMerge(items,mode,studioTotal());const before=rqHistorySnapshot();studioHalt();lmsSubtitles=next;rqResetSubEdit();rqHistoryMark(before);renderSubtitleItems();renderProTracks();if(!$('cutStudio').classList.contains('hidden'))$('cutStudioMount').appendChild($('proTracks'));studioPaint(studioSeek);return true}catch(e){alert(e.message);return false}
+}
+function rqCaptionStamp(t,vtt=false){
+ const n=Math.max(0,Math.round(t*1000)),h=Math.floor(n/3600000),m=Math.floor(n/60000)%60,s=Math.floor(n/1000)%60,ms=n%1000;
+ return [h,m,s].map(x=>String(x).padStart(2,'0')).join(':')+(vtt?'.':',')+String(ms).padStart(3,'0');
+}
+function rqCaptionFile(vtt=false){
+ const list=lmsSubtitles.slice().sort((a,b)=>a.start-b.start);
+ return (vtt?'WEBVTT\n\n':'')+list.map((c,i)=>(vtt?'':(i+1)+'\n')+rqCaptionStamp(c.start,vtt)+' --> '+rqCaptionStamp(c.start+c.duration,vtt)+'\n'+c.text).join('\n\n')+'\n';
+}
+function rqCaptionDownload(vtt){
+ if(!lmsSubtitles.length){alert('Keine Untertitel vorhanden.');return}const ext=vtt?'vtt':'srt',url=URL.createObjectURL(new Blob([rqCaptionFile(vtt)],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=($('title').value||'Untertitel').replace(/[^\p{L}\p{N}_. -]/gu,'_')+'.'+ext;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
+function rqBulkCaptionMarkup(){
+ return '<div class="rq-title-switch"><button type="button" id="rqBulkSubBack">Einzeln</button><button type="button" class="rq-title-on">Text / Datei</button></div><div class="rq-title-switch"><button type="button" id="rqCaptionImport">SRT / VTT einlesen</button><button type="button" id="rqCaptionSRT">SRT speichern</button><button type="button" id="rqCaptionVTT">VTT speichern</button></div><input hidden type="file" id="rqCaptionInput" accept=".srt,.vtt,text/plain,text/vtt"><label>Vorhandene Untertitel<select id="rqCaptionMode"><option value="append">Ergänzen</option><option value="replace">Ersetzen (rückgängig möglich)</option></select></label><textarea id="rqCaptionText" rows="3" maxlength="40000" placeholder="Liedtext oder gesprochener Text, eine Zeile pro Untertitel" aria-label="Text für Untertitel"></textarea><div class="rq-title-grid"><label>Start (s)<input type="number" id="rqCaptionStart" min="0" max="'+studioTotal()+'" step=".1" value="'+studioSeek.toFixed(2)+'"></label><label>Ende (s)<input type="number" id="rqCaptionEnd" min="0" max="'+studioTotal()+'" step=".1" value="'+studioTotal().toFixed(2)+'"></label></div><button id="rqCaptionGenerate" type="button">Text zeitlich verteilen</button><small>Die Zeilen werden nach Textlänge verteilt; keine automatische Spracherkennung.</small><small id="rqCaptionStatus" role="status"></small>';
+}
+function rqBindBulkCaption(){
+ $('rqBulkSubBack').onclick=()=>rqOpenCutTool('subtitle');
+ $('rqCaptionImport').onclick=()=>$('rqCaptionInput').click();
+ $('rqCaptionInput').onchange=async()=>{const f=$('rqCaptionInput').files[0],mode=$('rqCaptionMode').value,token=rqRestoreToken; if(!f)return;try{if(f.size>1000000)throw Error('Datei zu groß.');const text=await f.text();if(token!==rqRestoreToken||rqCutMode!=='bulkSubtitle')return;const items=rqCaptionParse(text);if(rqCaptionCommit(items,mode))$('rqCaptionStatus').textContent=items.length+' Untertitel importiert.'}catch(e){alert(e.message)}finally{if($('rqCaptionInput'))$('rqCaptionInput').value=''}};
+ $('rqCaptionGenerate').onclick=()=>{try{const start=Number($('rqCaptionStart').value),end=Number($('rqCaptionEnd').value),items=rqCaptionDistribute($('rqCaptionText').value,start,end);if(rqCaptionCommit(items,$('rqCaptionMode').value))$('rqCaptionStatus').textContent=items.length+' Untertitel erstellt.'}catch(e){alert(e.message)}};
+ $('rqCaptionSRT').onclick=()=>rqCaptionDownload(false);$('rqCaptionVTT').onclick=()=>rqCaptionDownload(true);
+}
+</script><script>function rqTitleTrimLine(l,mode,delta,total){
+ const n={...l},d=Math.round(delta*20)/20;
+ if(mode==='right')n.duration=rqRoundAudio(Math.max(.05,Math.min(total-l.start,l.duration+d)));
+ else if(mode==='left'){const end=Math.min(total,l.start+l.duration);n.start=rqRoundAudio(Math.max(0,Math.min(end-.05,l.start+d)));n.duration=rqRoundAudio(end-n.start)}
+ else n.start=rqRoundAudio(Math.max(0,Math.min(Math.max(0,total-l.duration),l.start+d)));
+ return n;
+}
+function rqBindTitleTimeline(root,total){
+ root.querySelectorAll('.rq-title-clip').forEach(clip=>{
+  let drag=null;
+  clip.addEventListener('pointerdown',e=>{
+   if(e.button!==0||!e.isPrimary||rqHistoryBusy())return;
+   const l=rqTitles.find(t=>t.id===clip.dataset.rqTitle);if(!l)return;
+   studioHalt();drag={id:e.pointerId,x:e.clientX,y:e.clientY,l,before:{...l},snapshot:rqHistorySnapshot(),mode:e.target.closest('[data-rq-title-trim]')?.dataset.rqTitleTrim||'move',width:clip.parentElement.getBoundingClientRect().width,axis:null};
+   clip.setPointerCapture?.(e.pointerId);e.stopPropagation();e.preventDefault()
+  });
+  clip.addEventListener('pointermove',e=>{
+   if(!drag||e.pointerId!==drag.id)return;
+   const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(!drag.axis&&Math.hypot(dx,dy)>6)drag.axis=Math.abs(dx)>=Math.abs(dy)?'x':'y';
+   if(drag.axis==='x'){Object.assign(drag.l,rqTitleTrimLine(drag.before,drag.mode,dx/Math.max(1,drag.width)*total,total));clip.style.left=drag.l.start/total*100+'%';clip.style.width=Math.max(0,Math.min(drag.l.duration,total-drag.l.start))/total*100+'%';rqPaintTitles($('studioSyncStage'),studioSeek)}e.preventDefault();e.stopPropagation();
+  });
+  const finish=(e,cancel)=>{if(!drag||e.pointerId!==drag.id)return;const d=drag;drag=null;if(cancel)Object.assign(d.l,d.before);
+   if(d.axis==='x'&&!cancel)rqHistoryMark(d.snapshot);
+   if(d.axis||cancel){rqTitleSelected=d.l.id;rqTitleRefresh(true);const scroll=root.querySelector('.pro-scroll');if(scroll)scroll.dataset.rqPanUntil=String(performance.now()+350)}
+   if(!cancel&&d.axis!=='y')rqTitleSelect(d.l.id);e.preventDefault();e.stopPropagation()
+  };
+  clip.addEventListener('pointerup',e=>finish(e,false));clip.addEventListener('pointercancel',e=>finish(e,true));clip.addEventListener('lostpointercapture',e=>{if(drag)finish(e,true)});
+ });
 }
 </script></body></html>
